@@ -1,0 +1,50 @@
+/* Aolary — public marketing site. Plain CSS, no frameworks, no tracking. */
+:root {
+  --navy: #12324f;
+  --steel: #1f6f8b;
+  --accent: #e8590c;
+  --ink: #1c2733;
+  --muted: #5b6b7a;
+  --line: #dfe7ee;
+  --bg: #ffffff;
+  --soft: #f4f7fa;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: var(--bg); }
+a { color: var(--steel); }
+header.site { background: var(--navy); color: #fff; }
+header.site .wrap { max-width: 960px; margin: 0 auto; padding: 18px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+.brand { font-size: 26px; font-weight: 800; letter-spacing: 1px; color: #fff; text-decoration: none; }
+.brand small { display: block; font-size: 12px; font-weight: 400; letter-spacing: 2px; color: #bcd2e0; }
+nav.main { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+nav.main a { color: #d7e5ef; text-decoration: none; font-size: 15px; padding: 4px 2px; }
+nav.main a:hover, nav.main a.active { color: #fff; border-bottom: 2px solid var(--accent); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.hero { background: var(--soft); border-bottom: 1px solid var(--line); padding: 48px 0 40px; }
+.hero h1 { margin: 0 0 10px; font-size: 34px; line-height: 1.25; color: var(--navy); }
+.hero p.lede { font-size: 18px; color: var(--muted); max-width: 720px; }
+.cta-row { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-block; padding: 11px 22px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 15px; }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-secondary { background: #fff; color: var(--navy); border: 1px solid var(--navy); }
+section.block { padding: 34px 0; }
+section.block + section.block { border-top: 1px solid var(--line); }
+h2 { color: var(--navy); font-size: 24px; margin: 0 0 12px; }
+h3 { color: var(--navy); font-size: 19px; margin: 22px 0 8px; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 22px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+.card { border: 1px solid var(--line); border-radius: 8px; padding: 18px; background: #fff; }
+.card h3 { margin-top: 0; }
+.card .spec { font-weight: 700; color: var(--steel); }
+.tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--steel); }
+.steps { counter-reset: step; list-style: none; padding: 0; }
+.steps li { counter-increment: step; margin: 0 0 14px; padding-left: 40px; position: relative; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--navy); color: #fff; text-align: center; line-height: 28px; font-weight: 700; }
+.contact-box { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 22px; margin-top: 16px; }
+.contact-box p { margin: 0 0 6px; }
+footer.site { background: var(--navy); color: #bcd2e0; margin-top: 20px; }
+footer.site .wrap { padding: 22px 20px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; }
+footer.site a { color: #fff; }
+.note { font-size: 14px; color: var(--muted); }
+@media (max-width: 600px) { .hero h1 { font-size: 26px; } }
