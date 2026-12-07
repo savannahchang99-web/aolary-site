@@ -1,13 +1,15 @@
-/* Aolary — public marketing site. Plain CSS, no frameworks, no tracking. */
+/* Aolary — public marketing site. Plain CSS, no frameworks, no tracking.
+   Palette: brand v2 — electric blue #0A5BFF, deep navy #081220,
+   cyan #22B8D8, ice blue #6FE6FE, mist grey #D9E1EA. */
 :root {
-  --navy: #12324f;
-  --steel: #1f6f8b;
-  --accent: #e8590c;
+  --navy: #081220;
+  --steel: #0a5bff;
+  --accent: #0a5bff;
   --ink: #1c2733;
   --muted: #5b6b7a;
-  --line: #dfe7ee;
+  --line: #d9e1ea;
   --bg: #ffffff;
-  --soft: #f4f7fa;
+  --soft: #d9e1ea;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: var(--bg); }
@@ -15,9 +17,9 @@ a { color: var(--steel); }
 header.site { background: var(--navy); color: #fff; }
 header.site .wrap { max-width: 960px; margin: 0 auto; padding: 18px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
 .brand { font-size: 26px; font-weight: 800; letter-spacing: 1px; color: #fff; text-decoration: none; }
-.brand small { display: block; font-size: 12px; font-weight: 400; letter-spacing: 2px; color: #bcd2e0; }
+.brand small { display: block; font-size: 12px; font-weight: 400; letter-spacing: 2px; color: #6fe6fe; }
 nav.main { display: flex; flex-wrap: wrap; gap: 4px 18px; }
-nav.main a { color: #d7e5ef; text-decoration: none; font-size: 15px; padding: 4px 2px; }
+nav.main a { color: #d9e1ea; text-decoration: none; font-size: 15px; padding: 4px 2px; }
 nav.main a:hover, nav.main a.active { color: #fff; border-bottom: 2px solid var(--accent); }
 .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
 .hero { background: var(--soft); border-bottom: 1px solid var(--line); padding: 48px 0 40px; }
@@ -43,7 +45,7 @@ ul { margin: 0 0 12px; padding-left: 22px; }
 .steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--navy); color: #fff; text-align: center; line-height: 28px; font-weight: 700; }
 .contact-box { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 22px; margin-top: 16px; }
 .contact-box p { margin: 0 0 6px; }
-footer.site { background: var(--navy); color: #bcd2e0; margin-top: 20px; }
+footer.site { background: var(--navy); color: #d9e1ea; margin-top: 20px; }
 footer.site .wrap { padding: 22px 20px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; }
 footer.site a { color: #fff; }
 .note { font-size: 14px; color: var(--muted); }
