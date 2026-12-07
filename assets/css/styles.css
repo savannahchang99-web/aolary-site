@@ -187,3 +187,34 @@ footer .bottom{border-top:1px solid #1C2F47;margin-top:32px;padding-top:18px;fon
   form.quote .row{grid-template-columns:1fr}
   .sec{padding:52px 0}
 }
+.quiz{border:1px solid var(--line);border-radius:20px;padding:30px;background:#fff;box-shadow:0 10px 30px rgba(16,73,125,.08);margin-top:32px}
+.quiz .q{display:none}
+.quiz .q.on{display:block}
+.quiz .opts{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.quiz .opts button{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:14px 20px;font-size:15px;font-weight:600;color:var(--dark);cursor:pointer;font-family:inherit}
+.quiz .opts button:hover{border-color:var(--accent);color:var(--accent)}
+.quiz .q .qstep{font-size:13px;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+.quiz .q h3{font-size:22px;margin:8px 0 4px}
+.quiz .result{display:none;margin-top:8px}
+.quiz .result.on{display:block}
+.quiz .result .pick{background:var(--mist);border-radius:14px;padding:20px;margin:16px 0}
+.quiz .result .pick h3{margin:4px 0}
+.quiz .back{font-size:13px;color:var(--muted);background:none;border:0;cursor:pointer;padding:0;text-decoration:underline}
+table.compare{width:100%;border-collapse:collapse;margin-top:28px;font-size:15px;background:#fff;border-radius:16px;overflow:hidden}
+table.compare th,table.compare td{border-bottom:1px solid var(--line);padding:13px 14px;text-align:left;vertical-align:top}
+table.compare th{background:var(--dark);color:#fff;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+table.compare tr:last-child td{border-bottom:0}
+table.compare td:first-child{font-weight:700;color:var(--dark);white-space:nowrap}
+.faq{margin-top:28px}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:12px;background:#fff}
+.faq summary{font-weight:700;color:var(--dark);font-size:16px;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:" +";color:var(--accent)}
+.faq details[open ] summary::after{content:" 3"}
+.faq p{margin-top:10px;font-size:15px}
+.faq .more{margin-top:8px}
+.partner{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.partner .pi{border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff}
+.partner .pi h3{font-size:17px;margin-bottom:6px}
+.partner .pi p{font-size:14px}
+@media(max-width:900px){.partner{grid-template-columns:1fr}table.compare{display:block;overflow-x:auto}}
