@@ -32,16 +32,24 @@ nav.main a.active{color:#fff;background:rgba(255,255,255,.16)}
 header.site .sp{flex:1}
 header.site .btn{padding:9px 18px;font-size:14px}
 .menu-btn{display:none;background:none;border:1.5px solid var(--ice);color:var(--ice);border-radius:8px;padding:7px 12px;font-size:14px;cursor:pointer}
-/* hero */
+/* hero — one big real photo, cropped as a banner (model 3: one visual, one job).
+   Factory at dusk behind a navy gradient; the headline answers the dealer in
+   3 seconds (model 1). The boiler itself is NOT in the hero — it leads the
+   lineup strip directly underneath. */
 .hero{background:linear-gradient(135deg,var(--base) 0%,var(--dark) 62%,var(--ink) 100%);color:#fff;padding:72px 0 64px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero-img{position:relative;background-size:cover;background-position:center 32%;padding:96px 0 150px}
+.hero-img::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,18,32,.88) 0%,rgba(16,73,125,.72) 46%,rgba(16,73,125,.28) 78%,rgba(8,18,32,.42) 100%)}
+.hero-img .wrap{position:relative;z-index:2}
 .hero h1{color:#fff}
 .hero h1 span{color:var(--ice)}
-.hero p{color:#C7D6E8;font-size:17px;margin-top:16px;max-width:540px}
-.hero .cta{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.hero .cn{font-size:clamp(28px,3.4vw,40px);font-weight:800;color:#fff;letter-spacing:2px;line-height:1.35}
+.hero p{color:#D5E2F0;font-size:17px;margin-top:16px;max-width:560px}
+.hero .cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
 .hero figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .hero figure img{width:100%;height:420px;object-fit:cover;object-position:top}
 .hero figcaption{font-size:13px;color:#9FB4CC;padding:10px 4px 0}
+.hero-note{margin-top:26px;font-size:14px;color:#BFD2E6}
+.hero-note b{color:#fff}
 /* trust bar */
 .trust{border-bottom:1px solid var(--line);background:#fff}
 .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:26px 24px}
@@ -53,10 +61,16 @@ header.site .btn{padding:9px 18px;font-size:14px}
 .sec.dark{background:var(--ink);color:#fff}
 .sec.dark h2{color:#fff}
 .sec.dark .lede{color:#B9C4D8}
+/* lineup strip overlapping the hero — the range at a glance, one screen down */
+.lineup{margin-top:-104px;position:relative;z-index:5}
+.lineup .cards{margin-top:0}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}
-.card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
-.card .ph{background:#EDF3F9;padding:20px 20px 0;text-align:center}
-.card .ph img{width:100%;max-width:190px;height:230px;object-fit:cover;object-position:top;margin:0 auto;border-radius:10px 10px 0 0}
+.card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 14px 34px rgba(8,18,32,.12)}
+/* product photo: the WHOLE boiler visible, never cover-cropped (the old bug:
+   fixed 230px + object-fit:cover cut every display in half). Transparent
+   cutout on a mist gradient, aspect 4/5, object-fit:contain. */
+.card .ph{background:linear-gradient(180deg,#F2F6FA 0%,#E3ECF5 100%);aspect-ratio:4/5;display:flex;align-items:flex-end;justify-content:center;padding:26px 18px 0}
+.card .ph img{width:auto;max-width:100%;height:100%;object-fit:contain}
 .card .bd{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
 .card .kw{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:1px;text-transform:uppercase}
 .card h3{margin:8px 0 6px}
@@ -83,12 +97,49 @@ header.site .btn{padding:9px 18px;font-size:14px}
 .spec th,.spec td{border-bottom:1px solid var(--line);padding:11px 8px;text-align:left;vertical-align:top}
 .spec th{width:32%;color:var(--dark)}
 .detail-hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
-.detail-hero figure{border-radius:20px;overflow:hidden;background:#EDF3F9;padding:24px 24px 0}
-.detail-hero figure img{width:100%;max-height:460px;object-fit:cover;object-position:top;margin:0 auto;border-radius:12px 12px 0 0}
+.detail-hero figure{border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#F2F6FA 0%,#E3ECF5 100%);aspect-ratio:4/5;display:flex;align-items:flex-end;justify-content:center;padding:28px 20px 0}
+.detail-hero figure img{width:auto;max-width:100%;height:100%;object-fit:contain}
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
 .gallery figure{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
-.gallery img{width:100%;height:220px;object-fit:cover;object-position:top}
+.gallery img{width:100%;height:220px;object-fit:cover;object-position:center}
+.gallery.contain img{height:260px;object-fit:contain;background:linear-gradient(180deg,#F2F6FA 0%,#E3ECF5 100%);padding:18px 12px 0}
 .gallery figcaption{font-size:13px;padding:10px 12px;color:var(--muted)}
+.gallery figcaption b{color:var(--dark)}
+/* proof rows (model 2: every claim has a photo) */
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:56px}
+.proof:first-of-type{margin-top:36px}
+.proof figure{border-radius:20px;overflow:hidden}
+.proof figure img{width:100%;height:360px;object-fit:cover}
+.proof figcaption{font-size:13px;color:var(--muted);padding:10px 4px 0}
+.proof h3{font-size:23px;margin:10px 0 8px}
+.proof p{font-size:15px;color:var(--muted)}
+/* inside-the-boiler strip: 3 photos, one job each (model 3) */
+.strip3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.strip3 figure{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.strip3 img{width:100%;height:250px;object-fit:cover}
+.strip3 figcaption{padding:14px 16px;font-size:14px;color:var(--muted)}
+.strip3 figcaption b{display:block;color:var(--dark);font-size:15px;margin-bottom:2px}
+/* wide banner figure (factory) */
+.widefig{border-radius:20px;overflow:hidden;position:relative}
+.widefig img{width:100%;height:420px;object-fit:cover}
+.widefig figcaption{position:absolute;left:0;right:0;bottom:0;padding:36px 28px 20px;background:linear-gradient(180deg,transparent,rgba(8,18,32,.82));color:#fff;font-size:15px}
+.widefig figcaption b{display:block;font-size:20px;margin-bottom:2px}
+/* scenario chooser */
+.scenarios{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.scenario{border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff}
+.scenario .ph{height:190px;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(180deg,#F2F6FA,#E3ECF5);border-radius:12px;margin-bottom:18px;padding:14px 10px 0}
+.scenario .ph img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.scenario h3{margin-bottom:6px}
+.scenario p{font-size:14px;color:var(--muted)}
+.scenario a.more{display:inline-block;margin-top:14px;font-weight:700;color:var(--accent);font-size:14px}
+/* engineering band */
+.eng{display:grid;grid-template-columns:.7fr 1.3fr;gap:40px;align-items:center;background:var(--ink);border-radius:22px;padding:36px;color:#fff}
+.eng figure{background:linear-gradient(180deg,#1B2F47,#0E1E33);border-radius:16px;aspect-ratio:4/3;display:flex;align-items:flex-end;justify-content:center;padding:20px 12px 0;overflow:hidden}
+.eng figure img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.eng h3{color:#fff;font-size:24px;margin:8px 0}
+.eng p{color:#B9C4D8;font-size:15px}
+.eng .tags{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.eng .tags span{border:1px solid #33507A;border-radius:999px;padding:6px 14px;font-size:13px;color:#D5E2F0}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
 .contact-card{border:1px solid var(--line);border-radius:18px;padding:26px}
 .contact-card h3{margin-bottom:6px}
@@ -114,9 +165,14 @@ footer a{display:block;padding:3px 0;color:#9FB4CC}
 footer a:hover{color:var(--ice)}
 footer .bottom{border-top:1px solid #1C2F47;margin-top:32px;padding-top:18px;font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:900px){
-  .hero .wrap,.two,.detail-hero{grid-template-columns:1fr}
+  .hero .wrap,.two,.detail-hero,.proof,.eng{grid-template-columns:1fr}
+  .hero-img{padding:72px 0 110px}
+  .lineup{margin-top:-56px}
   .hero figure img{height:320px}
+  .proof figure img{height:280px}
   .cards{grid-template-columns:1fr 1fr}
+  .strip3,.scenarios{grid-template-columns:1fr}
+  .strip3 img{height:220px}
   .trust .wrap{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr}
   .gallery{grid-template-columns:1fr 1fr}
