@@ -444,3 +444,7 @@ html,body{overflow-x:clip}
 .partner-stats b{color:#004986;font-size:26px;display:block}
 .partner-stats span{color:#64748B;font-size:14px}
 @media(max-width:800px){.partner-pillars,.partner-grid,.partner-factory{grid-template-columns:1fr}.partner-factory img{height:280px}}
+
+/* v103 tech-blue accent */
+.eyebrow,.partner-eyebrow{color:#0076C6}
+.btn:hover{background:#0076C6}
