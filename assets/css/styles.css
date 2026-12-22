@@ -257,3 +257,8 @@ table.spec th,table.spec td{padding:10px 14px}
 .comp6{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.comp6 .card img{width:100%;height:220px;object-fit:cover;display:block}.comp6 .bd{padding:18px}@media(max-width:900px){.comp6{grid-template-columns:1fr 1fr}}@media(max-width:560px){.comp6{grid-template-columns:1fr}}
 
 a.feat{display:block;cursor:pointer}
+/* v60 homepage smaller images, boiler first screen */
+.warm-carousel .slide img{height:360px!important;object-fit:cover}
+.hero-grid{min-height:480px!important;padding:36px 0!important}
+.hero-visual img{height:380px!important;width:auto;object-fit:contain}
+@media(max-width:700px){.warm-carousel .slide img{height:260px!important}.hero-grid{min-height:0!important}.hero-visual img{height:320px!important}}
