@@ -33,17 +33,22 @@
   '<a href="'+pre+d+'components/pump.html">'+L.hyd+'</a>'+
   '<a href="'+pre+d+'components/control.html">'+L.ctl+'</a>'+
   '<a href="'+pre+d+'products.html">'+L.all+'</a></div>';}
- // mega menu hover intent: keep open while moving into menu, delay close
+ // mega menu: hover opens, click pins open (never jumps), sub-items clickable
  var hdEl=document.querySelector('nav.main .hasdrop');
- if(hdEl){var mt=null;
-  hdEl.addEventListener('mouseenter',function(){clearTimeout(mt);hdEl.classList.add('open')});
-  hdEl.addEventListener('mouseleave',function(){mt=setTimeout(function(){hdEl.classList.remove('open')},350)});}
- // drawer: close on link click; mega toggle on mobile
- document.querySelectorAll('nav.main a').forEach(function(a){a.addEventListener('click',function(){
-   document.querySelector('nav.main').classList.remove('open')})});
  var hd=document.querySelector('nav.main .hasdrop > a');
- if(hd)hd.addEventListener('click',function(e){if(innerWidth<=768&&!hd.parentElement.classList.contains('open')){
-   e.preventDefault();hd.parentElement.classList.add('open')}});
+ if(hdEl&&hd){var mt=null,pinned=false;
+  hd.setAttribute('aria-haspopup','true');hd.setAttribute('aria-expanded','false');
+  function setOpen(v){hdEl.classList.toggle('open',v);hd.setAttribute('aria-expanded',v?'true':'false');}
+  hdEl.addEventListener('mouseenter',function(){clearTimeout(mt);setOpen(true)});
+  hdEl.addEventListener('mouseleave',function(){if(pinned)return;mt=setTimeout(function(){setOpen(false)},500)});
+  hd.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();pinned=!pinned;clearTimeout(mt);setOpen(pinned);});
+  document.addEventListener('click',function(e){if(!hdEl.contains(e.target)){pinned=false;setOpen(false);}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){pinned=false;setOpen(false);}});
+  hdEl.querySelectorAll('.drop a').forEach(function(a){a.addEventListener('click',function(){pinned=false;setOpen(false);
+   document.querySelector('nav.main').classList.remove('open');});});}
+ // drawer: close on ordinary link click (not the mega toggle)
+ document.querySelectorAll('nav.main > a').forEach(function(a){a.addEventListener('click',function(){
+   document.querySelector('nav.main').classList.remove('open')})});
  // chapter nav highlight
  var chap=document.querySelectorAll('.chapnav a');
  if(chap.length){var secs=[].map.call(chap,function(a){return document.querySelector(a.getAttribute('href'))});
