@@ -262,3 +262,7 @@ a.feat{display:block;cursor:pointer}
 .hero-grid{min-height:480px!important;padding:36px 0!important}
 .hero-visual img{height:380px!important;width:auto;object-fit:contain}
 @media(max-width:700px){.warm-carousel .slide img{height:260px!important}.hero-grid{min-height:0!important}.hero-visual img{height:320px!important}}
+/* v61 whole machine contain, no crop */
+.warm-carousel .slide img{object-fit:contain!important;background:#0C1C30}
+.hero-visual img,.hero-product{object-fit:contain!important}
+figure img,.secfig img,.split img,.card img{object-fit:contain!important}
