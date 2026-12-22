@@ -97,3 +97,26 @@ body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Noto Sans SC","PingFang
 .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0C1C30}
 .mbar a{flex:1;text-align:center;color:#fff;padding:16px 0;font-weight:600;font-size:15px}
 .mbar a+a{border-left:1px solid rgba(255,255,255,.18)}body{padding-bottom:54px}}
+
+/* V9 SPEC-V2 three scenes */
+.scene-product{background:#F5F7FA}.scene-lab{background:#0C1C30;color:#fff}
+.scene-lab h2,.scene-lab h3{color:#fff}.scene-lab .sub,.scene-lab .feat p{color:#b9c6d6}
+.scene-lab .feat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.scene-living{background:#f7f1e8}.scene-living .model{background:#fff}
+.asym{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px}
+.asym .feat:first-child{background:#0C1C30;color:#fff}.asym .feat:first-child p{color:#b9c6d6}
+.calc{background:#fff;border:1px solid #e2e8f0;border-radius:6px;padding:28px}
+.calc label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+.calc input,.calc select{width:100%;border:1px solid #d7dee8;border-radius:6px;padding:12px 14px;font-size:16px;font-family:inherit}
+.calc .out{font-size:34px;font-weight:700;color:#004986;margin:18px 0 4px}
+.calc .note,.note{font-size:14px;color:#64748B;line-height:1.6}
+input[type=range]{width:100%;accent-color:#004986;height:36px}
+.atlas{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.atlas .feat a{color:#004986;font-weight:600;display:block;margin-top:10px}
+.scene-lab .atlas .feat a{color:#7db8e8}
+.formula{font-size:26px;font-weight:700;color:#004986;margin-bottom:10px}
+table.compare{width:100%;border-collapse:collapse;font-size:15px;background:#fff}
+table.compare th,table.compare td{padding:14px 12px;border-bottom:1px solid #e2e8f0;text-align:left}
+table.compare th{color:#64748B;font-weight:600}
+.q01steps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:900px){.asym,.atlas,.q01steps{grid-template-columns:1fr}}
