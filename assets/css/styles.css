@@ -415,3 +415,11 @@ nav.main>a{padding-top:0;padding-bottom:0}
 /* v96 carousel hd */
 .warm-carousel .slide:nth-child(1) img,.warm-carousel .slide:nth-child(3) img{object-position:center center!important}
 @media(max-width:700px){.warm-carousel .slide:nth-child(1) img{object-position:78% center!important}.warm-carousel .slide:nth-child(3) img{object-position:72% center!important}}
+
+/* v97 carousel fully in frame: no 100vw overflow, no cover crop */
+html,body{overflow-x:clip}
+.warm-carousel{width:100%!important;max-width:100%!important;left:auto!important;transform:none!important;margin:0!important;overflow:hidden!important}
+.warm-carousel .slides{width:100%}
+.warm-carousel .slide{flex:0 0 100%;width:100%;max-width:100%;overflow:hidden}
+.warm-carousel .slide img{width:100%!important;height:auto!important;aspect-ratio:21/10!important;object-fit:contain!important;object-position:center center!important;background:#0C1C30;display:block}
+@media(max-width:700px){.warm-carousel .slide img{aspect-ratio:21/10!important;object-fit:contain!important;object-position:center center!important}}
