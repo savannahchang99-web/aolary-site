@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat-load estimator | Aolary</title><meta name="description" content="Gas wall-hung boilers, designed and built in Foshan, China since 2013. Heating and hot water, precise to ±0.5°C.">
+<link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html"><img src="assets/img/aolary-wordmark-blue.png" alt="Aolary"></a>
+<button class="menu-btn" type="button" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+<nav class="main"><span class="hasdrop"><a href="products.html">Products</a><span class="drop"><a href="products/a-series.html">A Series · 20–40 kW</a><a href="products/c7.html">C7 · 20–40 kW</a><a href="products/c9-pro.html">C9 Pro · 24–32 kW</a><a href="products/m6.html">M6 · 50–65 kW</a></span></span>
+<a href="technology.html">Technology</a><a href="solutions.html">Solutions</a>
+<a href="dealers.html">Partners</a><a href="knowledge.html">Resources</a>
+<a href="factory.html">About</a><a href="tools.html">Tools</a><a href="components.html">Components</a><a href="markets/kazakhstan.html">Markets</a><a href="contact.html">Contact</a></nav><div class="sp"></div>
+<select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="tools.html" selected>English</option><option value="zh/tools.html">中文</option><option value="ru/tools.html">Русский</option><option value="de/index.html">Deutsch</option><option value="tr/index.html">Türkçe</option><option value="ar/index.html">العربية</option><option value="es/index.html">Español</option><option value="fr/index.html">Français</option><option value="it/index.html">Italiano</option><option value="pl/index.html">Polski</option><option value="uk/index.html">Українська</option><option value="kk/index.html">Қазақша</option><option value="uz/index.html">O‘zbekcha</option><option value="ky/index.html">Кыргызча</option></select>
+<a class="btn small" href="https://wa.me/8618923280374">WhatsApp</a></div></header><main><section class="sec top"><div class="wrap"><h1 class="h1">Heat-load estimator</h1><p class="sub">Preliminary sizing from heated area, insulation and climate. Engineering estimate only — final selection needs project design.</p>
+<div class="calc" style="max-width:860px;margin:24px auto"><label>Heated area (m²)</label><input id="hl-a" type="number" value="120" min="10">
+<label>Ceiling height (m)</label><input id="hl-h" type="number" value="2.8" step="0.1">
+<label>Insulation / building type</label><select id="hl-i"><option value="45">New / well insulated · 45 W/m²</option><option value="65" selected>Standard · 65 W/m²</option><option value="90">Old / poor insulation · 90 W/m²</option><option value="120">Very cold / uninsulated · 120 W/m²</option></select>
+<label>Design outdoor temp. (°C)</label><input id="hl-o" type="number" value="-15"><label>Indoor temp. (°C)</label><input id="hl-n" type="number" value="21">
+<label>Hot-water points</label><input id="hl-d" type="number" value="1" min="0">
+<div class="out" id="hl-out">—</div><div id="hl-rec"></div><p class="note">Basis: area × specific load adjusted for ceiling height and temperature difference, plus hot-water allowance. Not a substitute for a room-by-room heat-loss calculation.</p>
+<p><a class="btn" href="inquiry.html" id="hl-inq">Send an inquiry →</a></p></div></div></section>
+<script>function hl(){var a=+document.getElementById('hl-a').value||0,h=+document.getElementById('hl-h').value||2.8,i=+document.getElementById('hl-i').value,o=+document.getElementById('hl-o').value,n=+document.getElementById('hl-n').value,d=+document.getElementById('hl-d').value||0;
+var kw=a*i/1000*(h/2.8)*Math.max(.6,(n-o)/36)+d*2;kw=Math.round(kw*10)/10;
+var rec=kw<=20?'20 kW · A / C7':kw<=24?'24 kW · A / C7 / C9 Pro':kw<=28?'28 kW · A / C7 / C9 Pro':kw<=32?'32 kW · A / C7 / C9 Pro':kw<=40?'40 kW · A / C7':'50–65 kW · M6 / cascade';
+document.getElementById('hl-out').textContent='Estimated heat load: '+kw+' kW';document.getElementById('hl-rec').textContent='Recommended range: '+rec;
+document.getElementById('hl-inq').href='inquiry.html?model='+encodeURIComponent(rec)+'&note='+encodeURIComponent('Estimated heat load '+kw+' kW, '+a+' m²');}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',hl));hl();</script></main></main><footer><div class="wrap"><div class="fgrid">
+<div><img class="flogo" src="assets/img/aolary-wordmark-blue.png" alt="Aolary"><p>Gas wall-hung boilers · Foshan, China</p></div>
+<div><h4>Products</h4><a href="products/a-series.html">A Series</a><a href="products/c7.html">C7</a><a href="products/c9-pro.html">C9 Pro</a><a href="products/m6.html">M6</a></div>
+<div><h4>Contact</h4><a href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a><a href="https://wa.me/8618923280374">WhatsApp +86 189 2328 0374</a></div>
+</div><div class="fbot">© Aolary · aolarytech.com</div></div></footer><div class="mbar"><a href="mailto:savannah.chang@aolarytech.com">Email</a><a href="https://wa.me/8618923280374">WhatsApp</a><a href="contact.html#inquiry">Inquiry</a></div><script src="assets/js/site.js" defer></script></body></html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подбор запчастей | Aolary</title><meta name="description" content="Настенные газовые котлы. Проектируем и производим в Фошане, Китай, с 2013 года. Отопление и горячая вода с точностью ±0,5°C.">
+<link rel="stylesheet" href="../assets/css/styles.css"></head><body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../ru/index.html"><img src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"></a>
+<button class="menu-btn" type="button" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+<nav class="main"><span class="hasdrop"><a href="../ru/products.html">Продукция</a><span class="drop"><a href="../products/a-series.html">A Series · 20–40 kW</a><a href="../products/c7.html">C7 · 20–40 kW</a><a href="../products/c9-pro.html">C9 Pro · 24–32 kW</a><a href="../products/m6.html">M6 · 50–65 kW</a></span></span>
+<a href="../ru/technology.html">Технологии</a><a href="../ru/solutions.html">Решения</a>
+<a href="../ru/dealers.html">Партнёрам</a><a href="../ru/knowledge.html">Ресурсы</a>
+<a href="../ru/factory.html">О компании</a><a href="tools.html">Инструменты</a><a href="components.html">Компоненты</a><a href="markets/kazakhstan.html">Рынки</a><a href="../ru/contact.html">Контакты</a></nav><div class="sp"></div>
+<select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../tools.html">English</option><option value="../zh/tools.html">中文</option><option value="tools.html" selected>Русский</option><option value="../de/index.html">Deutsch</option><option value="../tr/index.html">Türkçe</option><option value="../ar/index.html">العربية</option><option value="../es/index.html">Español</option><option value="../fr/index.html">Français</option><option value="../it/index.html">Italiano</option><option value="../pl/index.html">Polski</option><option value="../uk/index.html">Українська</option><option value="../kk/index.html">Қазақша</option><option value="../uz/index.html">O‘zbekcha</option><option value="../ky/index.html">Кыргызча</option></select>
+<a class="btn small" href="https://wa.me/8618923280374">WhatsApp</a></div></header><main><section class="sec top"><div class="wrap"><h1 class="h1">Подбор запчастей</h1><p class="sub">Выберите серию, мощность и узел. Показываются только проверенные артикулы; непроверенная совместимость не рекомендуется — пришлите фото шильдика.</p>
+<div class="calc" style="max-width:860px;margin:24px auto"><label>Серия</label><select id="pf-s"><option>A Series</option><option>C7 (F3)</option><option>C9 Pro (Q01)</option><option>M6</option><option>AS19</option></select>
+<label>Мощность (кВт)</label><select id="pf-p"><option>20</option><option selected>24</option><option>28</option><option>32</option><option>40</option><option>50</option><option>65</option></select>
+<label>Узел</label><select id="pf-c"><option value="valve">Gas proportional valve</option><option value="fan">Fan</option><option value="vessel">Expansion vessel</option><option value="pump">Circulation pump</option><option value="plate">Plate heat exchanger</option><option value="main">Main heat exchanger</option><option value="burner">Burner</option><option value="control">Control system</option></select>
+<div class="out" id="pf-out">—</div><p class="note">Перед заказом подтвердите фото шильдика.</p><p><a class="btn" id="pf-inq" href="inquiry.html">Отправить запрос →</a></p></div></div></section>
+<script>var KNOWN={valve:'PCV-B01 (verified model on file)',fan:'YS-BBGL35D (verified model on file)',vessel:'6 L (verified size on file)',pump:'GRUNDFOS (brand verified; exact model by nameplate)'};
+function pf(){var s=document.getElementById('pf-s').value,p=document.getElementById('pf-p').value,c=document.getElementById('pf-c').value;
+var r=KNOWN[c]||'No verified part number on file — do not order by guess. Send nameplate + part photo.';
+document.getElementById('pf-out').textContent=s+' '+p+' kW · '+r;
+document.getElementById('pf-inq').href='inquiry.html?model='+encodeURIComponent(s+' '+p+'kW '+c)+'&note='+encodeURIComponent(r);}
+document.querySelectorAll('select').forEach(e=>e.addEventListener('change',pf));pf();</script></main></main><footer><div class="wrap"><div class="fgrid">
+<div><img class="flogo" src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"><p>Настенные газовые котлы · Фошань, Китай</p></div>
+<div><h4>Продукция</h4><a href="../ru/products/a-series.html">A Series</a><a href="../ru/products/c7.html">C7</a><a href="../ru/products/c9-pro.html">C9 Pro</a><a href="../ru/products/m6.html">M6</a></div>
+<div><h4>Контакты</h4><a href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a><a href="https://wa.me/8618923280374">WhatsApp +86 189 2328 0374</a></div>
+</div><div class="fbot">© Aolary · aolarytech.com</div></div></footer><div class="mbar"><a href="mailto:savannah.chang@aolarytech.com">Email</a><a href="https://wa.me/8618923280374">WhatsApp</a><a href="../ru/contact.html#inquiry">Inquiry</a></div><script src="../assets/js/site.js" defer></script></body></html>

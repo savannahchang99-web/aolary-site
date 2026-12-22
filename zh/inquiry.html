@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>发送询盘 | Aolary</title><meta name="description" content="燃气壁挂炉，2013年起在中国佛山设计制造。采暖与生活热水，±0.5°C精准恒温。">
+<link rel="stylesheet" href="../assets/css/styles.css"></head><body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../zh/index.html"><img src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"></a>
+<button class="menu-btn" type="button" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+<nav class="main"><span class="hasdrop"><a href="../zh/products.html">产品</a><span class="drop"><a href="../products/a-series.html">A Series · 20–40 kW</a><a href="../products/c7.html">C7 · 20–40 kW</a><a href="../products/c9-pro.html">C9 Pro · 24–32 kW</a><a href="../products/m6.html">M6 · 50–65 kW</a></span></span>
+<a href="../zh/technology.html">技术</a><a href="../zh/solutions.html">解决方案</a>
+<a href="../zh/dealers.html">合作</a><a href="../zh/knowledge.html">资源</a>
+<a href="../zh/factory.html">关于</a><a href="tools.html">工程工具</a><a href="components.html">配件中心</a><a href="markets/kazakhstan.html">市场</a><a href="../zh/contact.html">联系</a></nav><div class="sp"></div>
+<select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../tools.html">English</option><option value="tools.html" selected>中文</option><option value="../ru/tools.html">Русский</option><option value="../de/index.html">Deutsch</option><option value="../tr/index.html">Türkçe</option><option value="../ar/index.html">العربية</option><option value="../es/index.html">Español</option><option value="../fr/index.html">Français</option><option value="../it/index.html">Italiano</option><option value="../pl/index.html">Polski</option><option value="../uk/index.html">Українська</option><option value="../kk/index.html">Қазақша</option><option value="../uz/index.html">O‘zbekcha</option><option value="../ky/index.html">Кыргызча</option></select>
+<a class="btn small" href="https://wa.me/8618923280374">WhatsApp</a></div></header><main><section class="sec top"><div class="wrap"><h1 class="h1">发送询盘</h1><p class="sub">填写国家、型号、数量和时间。询盘自动评分、保存在本机，并通过邮件或WhatsApp发送——无需注册。</p>
+<div class="calc" style="max-width:860px;margin:24px auto">
+<label>姓名</label><input id="q-name"><label>公司</label><input id="q-company">
+<label>国家/城市</label><input id="q-country"><label>邮箱</label><input id="q-email" type="email">
+<label>WhatsApp</label><input id="q-wa"><label>意向型号</label><input id="q-model">
+<label>数量（台）</label><input id="q-qty" type="number" min="1"><label>留言</label><textarea id="q-msg" rows="4" style="width:100%"></textarea>
+<div class="out" id="q-score">优先级评分: —</div>
+<p><button class="btn" onclick="sendQ('mail')">邮件发送</button> <button class="btn" onclick="sendQ('wa')">WhatsApp发送</button> <button class="btn" onclick="exportQ()">导出CSV</button></p>
+<p class="note">savannah.chang@aolarytech.com · WhatsApp +86 18923280374</p><div id="q-list"></div></div></div></section>
+<script>var P=new URLSearchParams(location.search);if(P.get('model'))document.getElementById('q-model').value=P.get('model');if(P.get('note'))document.getElementById('q-msg').value=P.get('note');
+function val(id){return document.getElementById(id).value.trim()}
+function score(){var s=0;if(val('q-country'))s+=20;if(val('q-model'))s+=20;var q=+val('q-qty');if(q>=100)s+=30;else if(q>=10)s+=20;else if(q>0)s+=10;if(val('q-company'))s+=15;if(val('q-email')||val('q-wa'))s+=15;document.getElementById('q-score').textContent='优先级评分: '+s+'/100';return s}
+document.querySelectorAll('input,textarea').forEach(e=>e.addEventListener('input',score));score();
+function sendQ(ch){var d={time:new Date().toISOString(),name:val('q-name'),company:val('q-company'),country:val('q-country'),email:val('q-email'),wa:val('q-wa'),model:val('q-model'),qty:val('q-qty'),msg:val('q-msg'),score:score(),source:location.href};
+var all=JSON.parse(localStorage.getItem('aolary-leads')||'[]');all.push(d);localStorage.setItem('aolary-leads',JSON.stringify(all));listQ();
+var body=Object.entries(d).map(e=>e[0]+': '+e[1]).join('\n');
+if(ch=='mail')location.href='mailto:savannah.chang@aolarytech.com?subject='+encodeURIComponent('Aolary inquiry '+(d.model||''))+'&body='+encodeURIComponent(body);
+else open('https://wa.me/8618923280374?text='+encodeURIComponent(body));}
+function listQ(){var all=JSON.parse(localStorage.getItem('aolary-leads')||'[]');document.getElementById('q-list').innerHTML='<p class="note">本机已保存询盘: '+all.length+'</p>'}
+function exportQ(){var all=JSON.parse(localStorage.getItem('aolary-leads')||'[]');if(!all.length)return;var csv=Object.keys(all[0]).join(',')+'\n'+all.map(r=>Object.values(r).map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\n');
+var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='aolary-leads.csv';a.click()}listQ();</script></main></main><footer><div class="wrap"><div class="fgrid">
+<div><img class="flogo" src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"><p>燃气壁挂炉 · 中国佛山</p></div>
+<div><h4>产品</h4><a href="../zh/products/a-series.html">A Series</a><a href="../zh/products/c7.html">C7</a><a href="../zh/products/c9-pro.html">C9 Pro</a><a href="../zh/products/m6.html">M6</a></div>
+<div><h4>联系</h4><a href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a><a href="https://wa.me/8618923280374">WhatsApp +86 189 2328 0374</a></div>
+</div><div class="fbot">© Aolary · aolarytech.com</div></div></footer><div class="mbar"><a href="mailto:savannah.chang@aolarytech.com">Email</a><a href="https://wa.me/8618923280374">WhatsApp</a><a href="../zh/contact.html#inquiry">Inquiry</a></div><script src="../assets/js/site.js" defer></script></body></html>

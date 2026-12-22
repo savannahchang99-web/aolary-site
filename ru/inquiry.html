@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Отправить запрос | Aolary</title><meta name="description" content="Настенные газовые котлы. Проектируем и производим в Фошане, Китай, с 2013 года. Отопление и горячая вода с точностью ±0,5°C.">
+<link rel="stylesheet" href="../assets/css/styles.css"></head><body>
+<header class="site"><div class="wrap">
+<a class="logo" href="../ru/index.html"><img src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"></a>
+<button class="menu-btn" type="button" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
+<nav class="main"><span class="hasdrop"><a href="../ru/products.html">Продукция</a><span class="drop"><a href="../products/a-series.html">A Series · 20–40 kW</a><a href="../products/c7.html">C7 · 20–40 kW</a><a href="../products/c9-pro.html">C9 Pro · 24–32 kW</a><a href="../products/m6.html">M6 · 50–65 kW</a></span></span>
+<a href="../ru/technology.html">Технологии</a><a href="../ru/solutions.html">Решения</a>
+<a href="../ru/dealers.html">Партнёрам</a><a href="../ru/knowledge.html">Ресурсы</a>
+<a href="../ru/factory.html">О компании</a><a href="tools.html">Инструменты</a><a href="components.html">Компоненты</a><a href="markets/kazakhstan.html">Рынки</a><a href="../ru/contact.html">Контакты</a></nav><div class="sp"></div>
+<select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../tools.html">English</option><option value="../zh/tools.html">中文</option><option value="tools.html" selected>Русский</option><option value="../de/index.html">Deutsch</option><option value="../tr/index.html">Türkçe</option><option value="../ar/index.html">العربية</option><option value="../es/index.html">Español</option><option value="../fr/index.html">Français</option><option value="../it/index.html">Italiano</option><option value="../pl/index.html">Polski</option><option value="../uk/index.html">Українська</option><option value="../kk/index.html">Қазақша</option><option value="../uz/index.html">O‘zbekcha</option><option value="../ky/index.html">Кыргызча</option></select>
+<a class="btn small" href="https://wa.me/8618923280374">WhatsApp</a></div></header><main><section class="sec top"><div class="wrap"><h1 class="h1">Отправить запрос</h1><p class="sub">Укажите страну, модель, количество и сроки. Запрос оценивается, сохраняется на устройстве и отправляется по email или WhatsApp.</p>
+<div class="calc" style="max-width:860px;margin:24px auto">
+<label>Имя</label><input id="q-name"><label>Компания</label><input id="q-company">
+<label>Страна / город</label><input id="q-country"><label>Email</label><input id="q-email" type="email">
+<label>WhatsApp</label><input id="q-wa"><label>Интересующая модель</label><input id="q-model">
+<label>Количество (шт.)</label><input id="q-qty" type="number" min="1"><label>Сообщение</label><textarea id="q-msg" rows="4" style="width:100%"></textarea>
+<div class="out" id="q-score">Приоритет: —</div>
+<p><button class="btn" onclick="sendQ('mail')">Отправить по email</button> <button class="btn" onclick="sendQ('wa')">Отправить в WhatsApp</button> <button class="btn" onclick="exportQ()">Экспорт CSV</button></p>
+<p class="note">savannah.chang@aolarytech.com · WhatsApp +86 18923280374</p><div id="q-list"></div></div></div></section>
+<script>var P=new URLSearchParams(location.search);if(P.get('model'))document.getElementById('q-model').value=P.get('model');if(P.get('note'))document.getElementById('q-msg').value=P.get('note');
+function val(id){return document.getElementById(id).value.trim()}
+function score(){var s=0;if(val('q-country'))s+=20;if(val('q-model'))s+=20;var q=+val('q-qty');if(q>=100)s+=30;else if(q>=10)s+=20;else if(q>0)s+=10;if(val('q-company'))s+=15;if(val('q-email')||val('q-wa'))s+=15;document.getElementById('q-score').textContent='Приоритет: '+s+'/100';return s}
+document.querySelectorAll('input,textarea').forEach(e=>e.addEventListener('input',score));score();
+function sendQ(ch){var d={time:new Date().toISOString(),name:val('q-name'),company:val('q-company'),country:val('q-country'),email:val('q-email'),wa:val('q-wa'),model:val('q-model'),qty:val('q-qty'),msg:val('q-msg'),score:score(),source:location.href};
+var all=JSON.parse(localStorage.getItem('aolary-leads')||'[]');all.push(d);localStorage.setItem('aolary-leads',JSON.stringify(all));listQ();
+var body=Object.entries(d).map(e=>e[0]+': '+e[1]).join('\n');
+if(ch=='mail')location.href='mailto:savannah.chang@aolarytech.com?subject='+encodeURIComponent('Aolary inquiry '+(d.model||''))+'&body='+encodeURIComponent(body);
+else open('https://wa.me/8618923280374?text='+encodeURIComponent(body));}
+function listQ(){var all=JSON.parse(localStorage.getItem('aolary-leads')||'[]');document.getElementById('q-list').innerHTML='<p class="note">Сохранённые запросы: '+all.length+'</p>'}
+function exportQ(){var all=JSON.parse(localStorage.getItem('aolary-leads')||'[]');if(!all.length)return;var csv=Object.keys(all[0]).join(',')+'\n'+all.map(r=>Object.values(r).map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\n');
+var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='aolary-leads.csv';a.click()}listQ();</script></main></main><footer><div class="wrap"><div class="fgrid">
+<div><img class="flogo" src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"><p>Настенные газовые котлы · Фошань, Китай</p></div>
+<div><h4>Продукция</h4><a href="../ru/products/a-series.html">A Series</a><a href="../ru/products/c7.html">C7</a><a href="../ru/products/c9-pro.html">C9 Pro</a><a href="../ru/products/m6.html">M6</a></div>
+<div><h4>Контакты</h4><a href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a><a href="https://wa.me/8618923280374">WhatsApp +86 189 2328 0374</a></div>
+</div><div class="fbot">© Aolary · aolarytech.com</div></div></footer><div class="mbar"><a href="mailto:savannah.chang@aolarytech.com">Email</a><a href="https://wa.me/8618923280374">WhatsApp</a><a href="../ru/contact.html#inquiry">Inquiry</a></div><script src="../assets/js/site.js" defer></script></body></html>
