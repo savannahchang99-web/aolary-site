@@ -59,3 +59,10 @@
   wc.addEventListener('mouseenter',function(){clearInterval(timer)});
   wc.addEventListener('mouseleave',auto);auto();}
 })();
+// v70 scroll reveal (Apple-style, restrained)
+(function(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var els=document.querySelectorAll('main h1,main h2,main h3,main figure,main .card,main .feat,main .matrix>*');
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+ els.forEach(function(el,i){if(el.closest('.warm-carousel'))return;el.classList.add('reveal');if(el.tagName==='FIGURE')el.classList.add('reveal-img');el.style.transitionDelay=(Math.min(i%4,3)*70)+'ms';io.observe(el);});
+})();
