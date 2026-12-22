@@ -8,8 +8,8 @@
  var lang=document.documentElement.lang||'en';
  var L={en:{gb:'Gas Boilers',cond:'Condensing Wall-Hung Boilers',conv:'Conventional Wall-Hung Boilers',comm:'Commercial Engineering Boilers',hp:'Heat Pumps',as:'Air source heat pumps',comp:'Components',comb:'Combustion systems',hx:'Heat exchangers',hyd:'Hydraulic systems',ctl:'Control systems',all:'All products →'},
  ru:{gb:'Газовые котлы',cond:'Конденсационные настенные котлы',conv:'Обычные настенные котлы',comm:'Коммерческие инженерные котлы',hp:'Тепловые насосы',as:'Воздушные тепловые насосы',comp:'Компоненты',comb:'Системы сгорания',hx:'Теплообменники',hyd:'Гидравлические системы',ctl:'Системы управления',all:'Вся продукция →'},
- zh:{gb:'燃气壁挂炉',cond:'冷凝壁挂炉',conv:'常规壁挂炉',comm:'商用工程机',hp:'热泵',as:'空气源热泵',comp:'核心配件',comb:'燃烧系统',hx:'换热器',hyd:'水力系统',ctl:'控制系统',all:'全部产品 →'}}[lang]||{};
- var d=(lang==='en'?'':lang+'/');
+ zh:{gb:'燃气壁挂炉',cond:'冷凝壁挂炉',conv:'常规壁挂炉',comm:'商用工程机',hp:'热泵',as:'空气源热泵',comp:'核心配件',comb:'燃烧系统',hx:'换热器',hyd:'水力系统',ctl:'控制系统',all:'全部产品 →'}}[lang]||{gb:'Gas Boilers',cond:'Condensing Wall-Hung Boilers',conv:'Conventional Wall-Hung Boilers',comm:'Commercial Engineering Boilers',hp:'Heat Pumps',as:'Air source heat pumps',comp:'Components',comb:'Combustion systems',hx:'Heat exchangers',hyd:'Hydraulic systems',ctl:'Control systems',all:'All products →'};
+ var d=(lang==='ru'||lang==='zh')?lang+'/':'';
  var drop=document.querySelector('nav.main .hasdrop .drop');
  if(drop&&L.gb){drop.classList.add('mega');drop.innerHTML=
   '<div><h4>'+L.gb+'</h4><a href="'+pre+d+'products/condensing.html"><strong>'+L.cond+'</strong></a>'+
@@ -49,6 +49,21 @@
  // drawer: close on ordinary link click (not the mega toggle)
  document.querySelectorAll('nav.main > a').forEach(function(a){a.addEventListener('click',function(){
    document.querySelector('nav.main').classList.remove('open')})});
+ // v104 mobile drawer: hamburger toggles full menu, language select cloned in
+ var navEl=document.querySelector('nav.main'),menuBtn=document.querySelector('.menu-btn');
+ if(navEl&&menuBtn){menuBtn.removeAttribute('onclick');menuBtn.setAttribute('aria-expanded','false');
+  var langSel=document.querySelector('header.site .langsel');
+  if(langSel&&!navEl.querySelector('.langsel-drawer')){var clone=langSel.cloneNode(true);
+   clone.className='langsel-drawer';clone.removeAttribute('onchange');
+   clone.addEventListener('change',function(){location.href=this.value;});
+   navEl.appendChild(clone);}
+  function setDrawer(v){navEl.classList.toggle('open',v);
+   menuBtn.setAttribute('aria-expanded',v?'true':'false');menuBtn.textContent=v?'✕':'☰';}
+  menuBtn.addEventListener('click',function(e){e.stopPropagation();setDrawer(!navEl.classList.contains('open'));});
+  document.addEventListener('click',function(e){if(navEl.classList.contains('open')&&!navEl.contains(e.target)&&e.target!==menuBtn)setDrawer(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setDrawer(false);});
+  navEl.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){
+   if(!a.parentElement.classList.contains('hasdrop'))setDrawer(false);});});}
  // chapter nav highlight
  var chap=document.querySelectorAll('.chapnav a');
  if(chap.length){var secs=[].map.call(chap,function(a){return document.querySelector(a.getAttribute('href'))});
