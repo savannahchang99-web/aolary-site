@@ -142,3 +142,6 @@ nav.main>a{padding-top:0;padding-bottom:0}
 .hasdrop.open .drop.mega{display:grid!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;transform:translateX(-50%) translateY(0)!important;transition:opacity .18s ease,transform .18s ease,visibility 0s!important}
 .drop.mega::before{content:"";position:absolute;left:0;right:0;top:-24px;height:24px}
 @media(max-width:1024px){.hasdrop.open .drop.mega{transform:none!important}.drop.mega::before{display:none}}
+/* v96 carousel hd */
+.warm-carousel .slide:nth-child(1) img,.warm-carousel .slide:nth-child(3) img{object-position:center center!important}
+@media(max-width:700px){.warm-carousel .slide:nth-child(1) img{object-position:78% center!important}.warm-carousel .slide:nth-child(3) img{object-position:72% center!important}}
