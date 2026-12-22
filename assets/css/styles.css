@@ -253,3 +253,5 @@ table.spec th,table.spec td{padding:10px 14px}
 .warm-carousel .slide img{width:100%;max-width:100%;object-fit:cover;object-position:center}
 .warm-carousel .slide img{height:min(78vh,820px)}
 @media(max-width:768px){.warm-carousel .slide img{height:62vh}}
+
+.comp6{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.comp6 .card img{width:100%;height:220px;object-fit:cover;display:block}.comp6 .bd{padding:18px}@media(max-width:900px){.comp6{grid-template-columns:1fr 1fr}}@media(max-width:560px){.comp6{grid-template-columns:1fr}}
