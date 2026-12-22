@@ -229,3 +229,7 @@ html,body{overflow-x:clip}
  .mbar{padding-bottom:env(safe-area-inset-bottom)}
  body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
 }
+
+/* v105 drawer lang clone desktop hidden, instant open */
+nav.main .langsel-drawer{display:none}
+@media(max-width:1024px){nav.main .langsel-drawer{display:block}nav.main{transition:none}nav.main.open{transition:none}}
