@@ -240,7 +240,7 @@ table.spec th,table.spec td{padding:10px 14px}
 .warm-carousel .cap p{margin:0;color:#DCE3E9}
 .warm-carousel .arrow{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#0C1C30;font-size:26px;cursor:pointer;z-index:2}
 .warm-carousel .prev{left:24px}.warm-carousel .next{right:24px}
-.warm-carousel .dots{position:absolute;bottom:16px;right:32px;display:flex;gap:8px;z-index:2}
+.warm-carousel .dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:2}
 .warm-carousel .dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0}
 .warm-carousel .dots button.on{background:#fff}
 @media(max-width:768px){.warm-carousel .slide img{height:380px}}
