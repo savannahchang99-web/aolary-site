@@ -266,3 +266,15 @@ a.feat{display:block;cursor:pointer}
 .warm-carousel .slide img{object-fit:contain!important;background:#0C1C30}
 .hero-visual img,.hero-product{object-fit:contain!important}
 figure img,.secfig img,.split img,.card img{object-fit:contain!important}
+/* v64 Dyson/Apple/Haier layout system */
+body{font-family:Inter,-apple-system,'Segoe UI','Noto Sans SC',sans-serif;color:#0C1C30;background:#fff;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+.sec,section{padding:72px 0}
+h1{font-size:48px;line-height:1.12;letter-spacing:-.02em}
+h2{font-size:34px;line-height:1.2;letter-spacing:-.01em;margin:0 0 14px}
+h3{font-size:20px}
+.sub,.lede{color:#64748B;font-size:17px;line-height:1.7}
+.btn{border-radius:999px;padding:13px 26px;font-weight:700}
+.card,.feat{border-radius:16px}
+img{border-radius:14px}
+@media(max-width:700px){h1{font-size:34px}h2{font-size:26px}.sec,section{padding:48px 0}}
