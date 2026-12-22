@@ -361,3 +361,11 @@ th,td{padding:10px 14px;border-bottom:1px solid #E6EBF0;text-align:left}
 .core-tech .core-card p{color:#64748B;margin:0;line-height:1.55}
 @media(max-width:900px){.core-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.warm-carousel{width:calc(100% - 24px);margin:12px auto 6px}.warm-carousel .slide img{height:340px!important}.factory-grid,.factory-aux{grid-template-columns:1fr}.factory-fig.factory-main{grid-column:span 1}.factory-fig.factory-main img{height:280px}.factory-fig img{height:210px}.core-grid{grid-template-columns:1fr}.core-tech .core-card img{height:190px!important}}
+
+/* v76 carousel whole machine, per-slide focal point */
+.warm-carousel{width:min(1240px,calc(100% - 32px));max-width:1240px}
+.warm-carousel .slide img{height:620px!important;object-fit:cover!important}
+.warm-carousel .slide:nth-child(1) img{object-position:100% center!important}
+.warm-carousel .slide:nth-child(2) img{object-position:center 72%!important}
+.warm-carousel .slide:nth-child(3) img{object-position:center 16%!important}
+@media(max-width:700px){.warm-carousel .slide img{height:400px!important}.warm-carousel .slide:nth-child(1) img{object-position:84% center!important}.warm-carousel .slide:nth-child(2) img{object-position:76% 66%!important}.warm-carousel .slide:nth-child(3) img{object-position:86% 14%!important}}
