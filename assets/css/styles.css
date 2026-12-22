@@ -316,3 +316,17 @@ img{border-radius:14px}
 .reveal-img{transform:translateY(18px) scale(.975)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* v71 consistency: frameless, unified image sizes, detail flow */
+.card,.feat{border:0!important;box-shadow:none!important;background:transparent!important}
+.card:hover{box-shadow:none!important}
+.card img,.feat img{width:100%;height:260px!important;object-fit:contain!important;background:transparent!important;border:0!important}
+.matrix{gap:32px}
+figure{margin-left:auto;margin-right:auto}
+.secfig img,.premix-hero-fig img{width:100%;border-radius:16px}
+.product-scene-fig img{height:460px!important;object-fit:cover!important}
+table{max-width:560px;margin:18px auto;border-collapse:collapse}
+th,td{padding:10px 14px;border-bottom:1px solid #E6EBF0;text-align:left}
+.hero-visual{border:0!important;background:transparent!important;box-shadow:none!important}
+#v51-main-visual{background:#0C1C30!important}
+@media(max-width:700px){.card img,.feat img{height:200px!important}.product-scene-fig img{height:300px!important}}
