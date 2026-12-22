@@ -128,3 +128,7 @@ header.site .sp{flex:1}.langsel{border:1px solid #DCE3E9;border-radius:6px;paddi
 .dgrid .num{color:#004986;font-weight:800;font-size:15px}.dgrid p{color:#64748B;margin:0}
 @media(max-width:900px){.dhero .wrap{grid-template-columns:1fr}.dcards,.dgrid{grid-template-columns:1fr 1fr}.dhero img{height:340px}}
 @media(max-width:560px){.dcards,.dgrid{grid-template-columns:1fr}}
+/* v94 fix vertical text */
+#aolary-service .matrix{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+#aolary-service .card{padding:28px}h3,h4{word-break:keep-all}
+@media(max-width:768px){#aolary-service .matrix{grid-template-columns:1fr 1fr}}

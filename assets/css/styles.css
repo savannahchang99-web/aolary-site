@@ -396,3 +396,9 @@ th,td{padding:10px 14px;border-bottom:1px solid #E6EBF0;text-align:left}
 /* v85 carousel slightly taller */
 .warm-carousel .slide img{aspect-ratio:21/10}
 @media(max-width:700px){.warm-carousel .slide img{aspect-ratio:5/4}}
+/* v94 fix vertical text: service cards + footer cols */
+#aolary-service .matrix{grid-template-columns:repeat(4,1fr)}
+#aolary-service .card{grid-column:auto!important;padding:28px}
+footer .cols{grid-template-columns:2fr 1fr 1fr 1.4fr}
+footer h4,footer a{white-space:normal;word-break:keep-all}
+@media(max-width:768px){#aolary-service .matrix{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr 1fr}}
