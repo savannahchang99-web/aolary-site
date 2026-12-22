@@ -203,3 +203,18 @@ select.pw-sel{border:1.5px solid #d2d2d7;border-radius:6px;padding:13px 16px;fon
  .hasdrop:hover .drop.mega{display:none}
  .hasdrop.open .drop.mega{display:grid}
  .chapnav{top:64px}.gallery-main img{height:360px}}
+
+/* V13 image harmony: white product backgrounds blend into card */
+.matrix .mcard{background:#F4F6F8;border-color:#e8edf2}
+.matrix .mcard:first-child{background:#F4F6F8;color:#0C1C30}
+.matrix .mcard:first-child p{color:#64748B}
+.matrix .mcard:first-child .more{color:#004986}
+.matrix .mcard img{height:280px;object-fit:contain;mix-blend-mode:multiply;margin:22px 0 18px}
+.card .ph img,.model img,.pimg img{mix-blend-mode:multiply}
+.card,.model{background:#F4F6F8}
+.sec.alt .card{background:#F4F6F8}
+.pimg{background:#F4F6F8;border-radius:6px}
+.comp-sec{max-width:860px}.comp-sec h3{margin:30px 0 10px}.comp-sec p,.comp-sec li{color:#475569;line-height:1.7}
+
+/* V14 hero blend */
+.hero-visual img,.hero-product{mix-blend-mode:multiply}
