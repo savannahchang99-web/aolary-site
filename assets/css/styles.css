@@ -379,3 +379,16 @@ th,td{padding:10px 14px;border-bottom:1px solid #E6EBF0;text-align:left}
 .warm-carousel .slide:nth-child(2) img{object-position:center 72%!important}
 .warm-carousel .slide:nth-child(3) img{object-position:center 14%!important}
 @media(max-width:700px){.warm-carousel .slide img{aspect-ratio:4/3}.warm-carousel .slide:nth-child(1) img{object-position:84% center!important}.warm-carousel .slide:nth-child(2) img{object-position:76% 66%!important}.warm-carousel .slide:nth-child(3) img{object-position:86% 10%!important}.warm-carousel .cap{padding:40px 0 34px}}
+
+/* v79 partnership layout */
+.partner-sec .eyebrow{color:#004986;letter-spacing:.18em;font-weight:600}
+.partner-photo{width:100%;display:block;border-radius:16px;margin:22px 0 8px}
+.partner-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding:26px 0;border-bottom:1px solid #DCE3E9}
+.partner-pillar h3{color:#004986;font-size:26px;margin:0 0 8px}
+.partner-pillar p{color:#475569;margin:0}
+.partner-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px 48px;padding-top:34px}
+.partner-item{display:flex;gap:20px;text-decoration:none;color:inherit}
+.partner-num{color:#004986;font-size:30px;font-weight:700;line-height:1.1}
+.partner-item h3{margin:2px 0 10px;font-size:21px}
+.partner-item p{color:#475569;margin:0;line-height:1.65}
+@media(max-width:700px){.partner-pillars,.partner-grid{grid-template-columns:1fr}.partner-pillar h3{font-size:22px}}
