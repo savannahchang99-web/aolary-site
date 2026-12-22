@@ -59,3 +59,18 @@ section{padding:72px 0}h1{font-size:48px;letter-spacing:-.02em}h2{font-size:34px
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
 @media(max-width:700px){.d-head h1{font-size:44px}.d-stats{grid-template-columns:1fr 1fr}.d-feats{grid-template-columns:1fr 1fr}.d-scene img{height:320px}.d-sec{padding:44px 0}}
+
+/* v89 detail fixes */
+.d-fig img{width:auto;height:auto;max-height:680px;object-fit:contain}
+.d-scene img{width:100%;height:auto;max-height:none;object-fit:contain}
+.d-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:1080px;margin:0 auto;text-align:left}
+.d-hero-grid .d-hero{padding:0;text-align:center}
+.d-intro p{color:#334155;font-size:17px;line-height:1.75;margin:0 0 18px}
+.d-intro ul{margin:0 0 8px;padding:0;list-style:none}
+.d-intro li{padding:9px 0 9px 26px;position:relative;border-bottom:1px solid #EEF2F6;font-weight:600}
+.d-intro li:before{content:"✓";position:absolute;left:2px;color:#004986;font-weight:800}
+.d-spec-wide{width:100%;max-width:1120px;margin:24px auto;border-collapse:collapse;font-size:15px}
+.d-spec-wide td{border:1px solid #DCE3E9;padding:13px 16px;text-align:left;vertical-align:top}
+.d-spec-wide td.lab{background:#F5F7FA;color:#64748B;width:17%;font-weight:600}
+.d-spec-wide td.val{width:33%;font-weight:600}
+@media(max-width:800px){.d-hero-grid{grid-template-columns:1fr;gap:28px}.d-spec-wide{font-size:13px}.d-spec-wide td{padding:9px 10px}}
