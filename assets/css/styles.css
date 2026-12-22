@@ -218,3 +218,29 @@ select.pw-sel{border:1.5px solid #d2d2d7;border-radius:6px;padding:13px 16px;fon
 
 /* V14 hero blend */
 .hero-visual img,.hero-product{mix-blend-mode:multiply}
+/* Mega menu hover stability v18: bridge gap + delayed close */
+.drop.mega{display:grid;visibility:hidden;opacity:0;pointer-events:none;transform:translateX(-50%) translateY(6px);transition:opacity .18s ease,transform .18s ease,visibility 0s linear .35s}
+.drop.mega::before{content:"";position:absolute;left:0;right:0;top:-22px;height:22px}
+.hasdrop:hover .drop.mega,.hasdrop:focus-within .drop.mega,.hasdrop.open .drop.mega{visibility:visible;opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0);transition:opacity .18s ease,transform .18s ease,visibility 0s}
+@media(max-width:768px){.drop.mega{transform:none;visibility:visible;opacity:1;pointer-events:auto;display:none}.hasdrop.open .drop.mega{display:grid;transform:none}}
+
+/* Spec tables v18: centered, compact */
+table.spec{max-width:860px;margin:0 auto;font-size:15px}
+table.spec th,table.spec td{padding:10px 14px}
+.catalogue-params .wrap{text-align:center}
+.catalogue-params table.spec{text-align:left}
+
+/* Home warm carousel v18 */
+.warm-carousel{position:relative;overflow:hidden;background:#0C1C30}
+.warm-carousel .slides{display:flex;transition:transform .7s ease}
+.warm-carousel .slide{min-width:100%;position:relative}
+.warm-carousel .slide img{width:100%;height:560px;object-fit:cover;display:block}
+.warm-carousel .cap{position:absolute;left:0;right:0;bottom:0;padding:56px 0 36px;background:linear-gradient(transparent,rgba(12,28,48,.82));color:#fff}
+.warm-carousel .cap h2{color:#fff;margin:0 0 6px}
+.warm-carousel .cap p{margin:0;color:#DCE3E9}
+.warm-carousel .arrow{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#0C1C30;font-size:26px;cursor:pointer;z-index:2}
+.warm-carousel .prev{left:24px}.warm-carousel .next{right:24px}
+.warm-carousel .dots{position:absolute;bottom:16px;right:32px;display:flex;gap:8px;z-index:2}
+.warm-carousel .dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0}
+.warm-carousel .dots button.on{background:#fff}
+@media(max-width:768px){.warm-carousel .slide img{height:380px}}

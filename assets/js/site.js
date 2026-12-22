@@ -23,6 +23,11 @@
   '<a href="'+pre+d+'components/pump.html">'+L.hyd+'</a>'+
   '<a href="'+pre+d+'components/control.html">'+L.ctl+'</a>'+
   '<a href="'+pre+d+'products.html">'+L.all+'</a></div>';}
+ // mega menu hover intent: keep open while moving into menu, delay close
+ var hdEl=document.querySelector('nav.main .hasdrop');
+ if(hdEl){var mt=null;
+  hdEl.addEventListener('mouseenter',function(){clearTimeout(mt);hdEl.classList.add('open')});
+  hdEl.addEventListener('mouseleave',function(){mt=setTimeout(function(){hdEl.classList.remove('open')},350)});}
  // drawer: close on link click; mega toggle on mobile
  document.querySelectorAll('nav.main a').forEach(function(a){a.addEventListener('click',function(){
    document.querySelector('nav.main').classList.remove('open')})});
@@ -38,4 +43,16 @@
  document.querySelectorAll('.thumbs button').forEach(function(b){b.onclick=function(){
   var main=document.querySelector('.gallery-main img');if(main)main.src=b.dataset.src;
   document.querySelectorAll('.thumbs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}});
+ // warm carousel auto-play
+ var wc=document.querySelector('.warm-carousel');
+ if(wc){var sl=wc.querySelector('.slides'),n=sl.children.length,idx=0,timer;
+  var dots=wc.querySelectorAll('.dots button');
+  function go(i){idx=(i+n)%n;sl.style.transform='translateX(-'+idx*100+'%)';
+   dots.forEach(function(d,j){d.classList.toggle('on',j===idx)});}
+  function auto(){clearInterval(timer);timer=setInterval(function(){go(idx+1)},4500);}
+  wc.querySelector('.prev').onclick=function(){go(idx-1);auto();};
+  wc.querySelector('.next').onclick=function(){go(idx+1);auto();};
+  dots.forEach(function(d,j){d.onclick=function(){go(j);auto();};});
+  wc.addEventListener('mouseenter',function(){clearInterval(timer)});
+  wc.addEventListener('mouseleave',auto);auto();}
 })();
