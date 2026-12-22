@@ -4,7 +4,7 @@
  addEventListener('scroll',function(){if(h)h.classList.toggle('shrunk',scrollY>40)},{passive:true});
  // Mega menu built from stylesheet path (prefix) + html lang
  var link=document.querySelector('link[rel=stylesheet]');
- var pre=link?link.getAttribute('href').replace('assets/css/styles.css',''):'';
+ var pre=link?link.getAttribute('href').split('?')[0].replace('assets/css/styles.css',''):'';
  var lang=document.documentElement.lang||'en';
  var L={en:{gb:'Gas Boilers',cond:'Condensing Wall-Hung Boilers',conv:'Conventional Wall-Hung Boilers',comm:'Commercial Engineering Boilers',hp:'Heat Pumps',as:'Air source heat pumps',comp:'Components',comb:'Combustion systems',hx:'Heat exchangers',hyd:'Hydraulic systems',ctl:'Control systems',all:'All products →'},
  ru:{gb:'Газовые котлы',cond:'Конденсационные настенные котлы',conv:'Обычные настенные котлы',comm:'Коммерческие инженерные котлы',hp:'Тепловые насосы',as:'Воздушные тепловые насосы',comp:'Компоненты',comb:'Системы сгорания',hx:'Теплообменники',hyd:'Гидравлические системы',ctl:'Системы управления',all:'Вся продукция →'},
