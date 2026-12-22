@@ -392,3 +392,7 @@ th,td{padding:10px 14px;border-bottom:1px solid #E6EBF0;text-align:left}
 .partner-item h3{margin:2px 0 10px;font-size:21px}
 .partner-item p{color:#475569;margin:0;line-height:1.65}
 @media(max-width:700px){.partner-pillars,.partner-grid{grid-template-columns:1fr}.partner-pillar h3{font-size:22px}}
+
+/* v85 carousel slightly taller */
+.warm-carousel .slide img{aspect-ratio:21/10}
+@media(max-width:700px){.warm-carousel .slide img{aspect-ratio:5/4}}
