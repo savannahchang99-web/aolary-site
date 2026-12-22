@@ -20,7 +20,7 @@ try:font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.tt
 except:font=ImageFont.load_default()
 d.text((w*.51,h*.285),'Aolary',font=font,fill=(0,73,134),anchor='mm');save('as01a-unit',im)
 im=crop('x','image-9a18862e.png',(0,.165,1,.60))
-small=im.resize((im.width//6,im.height//6)).resize(im.size).filter(ImageFilter.GaussianBlur(3));save('warehouse-stock',small)
+small=im.resize((im.width//4,im.height//4)).resize(im.size).filter(ImageFilter.GaussianBlur(2));save('warehouse-stock',small)
 save('dual-mode-homes',crop('x','image-0ea5e002.png',(0,.235,1,.615)))
 save('service-team',crop('x','image-213c31ac.png',(.015,.145,.985,.59)))
 save('partner-meeting',crop('x','image-7c6caca1.png',(.01,.145,.99,.525)))
