@@ -19,10 +19,22 @@
 <main><section class="sec"><div class="wrap"><h2>Поговорите напрямую с Savannah</h2><p class="lede">Напишите вашу страну, мощность, которую продаёте, и примерное количество. Ответим рекомендованными моделями, каталогом и предложением.</p>
     <div class="feat"><div><h3>WhatsApp</h3><p>+86 18923280374</p><a class="more" href="https://wa.me/8618923280374?text=Hi%20Savannah%2C%20I%20am%20interested%20in%20Aolary%20boilers.%20My%20country%20is%20___%2C%20power%20range%20___%2C%20quantity%20___.">→</a></div>
     <div><h3>Email</h3><p>savannah.chang@aolarytech.com</p><a class="more" href="mailto:savannah.chang@aolarytech.com?subject=Aolary%20boiler%20inquiry&body=Country%3A%20___%20%20Power%20range%3A%20___%20%20Quantity%3A%20___">→</a></div>
-    <div><h3>Завод</h3><p>Foshan, Guangdong, China</p><a class="more" href="factory.html">→</a></div></div></div></section><section class="band"><div class="wrap"><h2>Отправить запрос</h2><p>savannah.chang@aolarytech.com · WhatsApp +86 18923280374</p><div class="cta"><a class="btn light" href="https://wa.me/8618923280374">WhatsApp: +86 18923280374</a><a class="btn outline-light" href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a></div></div></section></main>
+    <div><h3>Завод</h3><p>Foshan, Guangdong, China</p><a class="more" href="factory.html">→</a></div></div></div></section><section class="band"><div class="wrap"><h2>Отправить запрос</h2><p>savannah.chang@aolarytech.com · WhatsApp +86 18923280374</p><div class="cta"><a class="btn light" href="https://wa.me/8618923280374">WhatsApp: +86 18923280374</a><a class="btn outline-light" href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a></div></div></section><section class="sec" id="inquiry"><div class="wrap"><h2>Запросить цену</h2><p class="sub">Укажите модель и количество. Ответим по почте или в WhatsApp.</p><form class="inq" onsubmit="return sendInq(this)">
+<label>Имя<input name="name" required></label><label>Компания<input name="company"></label>
+<label>Страна<input name="country"></label><label>Тип бизнеса<select name="biz"><option>Дистрибьютор</option><option>Импортёр</option><option>Проект / инжиниринг</option><option>OEM</option><option>Сервис / запчасти</option></select></label>
+<label>Почта<input name="email" type="email" required></label><label>WhatsApp<input name="wa"></label>
+<label>Продукт / модель<input name="model" value=""></label><label>Количество<input name="qty"></label>
+<label class="full">Требования<textarea name="msg" rows="4"></textarea></label>
+<button class="btn" type="submit">Отправить запрос</button></form>
+<script>function sendInq(f){var d=new FormData(f),lines=[];
+d.forEach(function(v,k){if(v)lines.push(k+': '+v)});
+lines.push('source: '+location.href);var q=new URLSearchParams(location.search);
+['utm_source','utm_medium','utm_campaign'].forEach(function(k){if(q.get(k))lines.push(k+': '+q.get(k))});
+var body=encodeURIComponent(lines.join('\n'));
+location.href='mailto:savannah.chang@aolarytech.com?subject='+encodeURIComponent('Inquiry '+(d.get('model')||'Aolary'))+'&body='+body;return false;}</script></div></section></main>
 <footer><div class="wrap"><div class="cols">
 <div><img src="../assets/img/aolary-wordmark-blue.png" alt="Aolary" style="height:26px;margin-bottom:14px"><p>Aolary · Foshan, China · since 2013</p><p>Тепловые системы будущего. Меньше — значит теплее.</p></div>
 <div><h4>Продукция</h4><a href="products/a-series.html">A Series</a><a href="products/c7.html">C7</a><a href="products/c9-pro.html">C9 Pro</a><a href="products/m6.html">M6</a></div>
 <div><h4>Aolary</h4><a href="factory.html">Завод</a><a href="dealers.html">Партнёрам</a><a href="support.html">Поддержка</a><a href="knowledge.html">Знания</a><a href="technology.html">Технологии</a></div>
 <div><h4>Контакты</h4><a href="https://wa.me/8618923280374">WhatsApp: +86 18923280374</a><a href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a><p>Foshan, Guangdong, China</p></div>
-</div><div class="bottom"><span>© 2026 Foshan Aolary Electrical Co., Ltd.</span><span>Тепловые системы будущего. Меньше — значит теплее.</span></div></div></footer></body></html>
+</div><div class="bottom"><span>© 2026 Foshan Aolary Electrical Co., Ltd.</span><span>Тепловые системы будущего. Меньше — значит теплее.</span></div></div></footer><div class="mbar"><a href="mailto:savannah.chang@aolarytech.com">Email</a><a href="https://wa.me/8618923280374">WhatsApp</a><a href="../ru/contact.html#inquiry">Inquiry</a></div></body></html>

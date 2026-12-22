@@ -81,3 +81,19 @@ footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:44px}footer .bot
 .btn.outline-light,.btn.light{background:#fff;color:#004986}
 nav.main{align-items:center}.hasdrop{display:inline-flex;align-items:center}
 .sec .wrap>p.sub{color:#6e6e73;font-size:20px}
+/* V8 SPEC-V1 */
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;color:#0C1C30}
+.wrap{max-width:1320px}.lede,.sub,.card p{color:#64748B}.sec{padding:100px 0}.sec.alt{background:#F5F7FA}
+.card,.model,.feat,.step{border-radius:6px}.card .ph img,.model img,.pimg,.pimg img,img.round,.hero-product{border-radius:6px}
+.hero{background:#F5F7FA}.btn{border-radius:6px}.pw,.badges span{border-radius:6px}
+.feat p{color:#64748B;line-height:1.6}.feat h3{margin-bottom:10px}
+.inq{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:860px}
+.inq label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600;color:#0C1C30}
+.inq input,.inq select,.inq textarea{border:1px solid #d7dee8;border-radius:6px;padding:13px 14px;font-size:16px;font-family:inherit;background:#fff}
+.inq input:focus,.inq select:focus,.inq textarea:focus{outline:2px solid #004986;border-color:#004986}
+.inq .full{grid-column:1/-1}.inq button{justify-self:start;border:0;cursor:pointer}
+.mbar{display:none}
+@media(max-width:640px){.inq{grid-template-columns:1fr}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0C1C30}
+.mbar a{flex:1;text-align:center;color:#fff;padding:16px 0;font-weight:600;font-size:15px}
+.mbar a+a{border-left:1px solid rgba(255,255,255,.18)}body{padding-bottom:54px}}
