@@ -303,3 +303,10 @@ img{border-radius:14px}
 .warm-carousel .prev{left:20px}.warm-carousel .next{right:20px}
 .warm-carousel .dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:3}
 @media(max-width:700px){#v51-main-visual{height:420px}.warm-carousel{width:calc(100% - 32px);margin:20px auto}.warm-carousel .slide img{height:320px!important}.warm-carousel .cap .wrap{padding:0 24px}.warm-carousel .prev{left:10px}.warm-carousel .next{right:10px}}
+
+/* v67 premix annotated top + Rinnai-style category cards */
+.premix-hero-fig{max-width:1100px;margin:8px auto 0}
+.premix-hero-fig img{width:100%;display:block;border-radius:16px}
+.premix-hero-fig figcaption{color:#64748B;font-size:15px;text-align:center;margin-top:12px}
+.card{transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 16px 40px rgba(12,28,48,.12);transform:translateY(-3px)}
