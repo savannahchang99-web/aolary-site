@@ -1,228 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://aolarytech.com/index.html</loc></url>
-<url><loc>https://aolarytech.com/products.html</loc></url>
-<url><loc>https://aolarytech.com/products/a-series.html</loc></url>
-<url><loc>https://aolarytech.com/products/a-series/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/a-series/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/a-series/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/a-series/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/a-series/36kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/a-series/40kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c7.html</loc></url>
-<url><loc>https://aolarytech.com/products/c7/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c7/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c7/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c7/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c7/36kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c7/40kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c9-pro.html</loc></url>
-<url><loc>https://aolarytech.com/products/c9-pro/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c9-pro/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c9-pro/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/c9-pro/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/m6.html</loc></url>
-<url><loc>https://aolarytech.com/products/m6/50kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/m6/55kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/m6/60kw.html</loc></url>
-<url><loc>https://aolarytech.com/products/m6/65kw.html</loc></url>
-<url><loc>https://aolarytech.com/factory.html</loc></url>
-<url><loc>https://aolarytech.com/dealers.html</loc></url>
-<url><loc>https://aolarytech.com/dealers/distributors.html</loc></url>
-<url><loc>https://aolarytech.com/dealers/projects.html</loc></url>
-<url><loc>https://aolarytech.com/dealers/spare-parts.html</loc></url>
-<url><loc>https://aolarytech.com/support.html</loc></url>
-<url><loc>https://aolarytech.com/support/installation.html</loc></url>
-<url><loc>https://aolarytech.com/support/usage.html</loc></url>
-<url><loc>https://aolarytech.com/support/troubleshooting.html</loc></url>
-<url><loc>https://aolarytech.com/support/maintenance.html</loc></url>
-<url><loc>https://aolarytech.com/support/troubleshooting/low-pressure.html</loc></url>
-<url><loc>https://aolarytech.com/support/troubleshooting/no-ignition.html</loc></url>
-<url><loc>https://aolarytech.com/support/troubleshooting/no-hot-water.html</loc></url>
-<url><loc>https://aolarytech.com/support/troubleshooting/noise.html</loc></url>
-<url><loc>https://aolarytech.com/knowledge.html</loc></url>
-<url><loc>https://aolarytech.com/knowledge/choosing.html</loc></url>
-<url><loc>https://aolarytech.com/knowledge/condensing-vs-classic.html</loc></url>
-<url><loc>https://aolarytech.com/knowledge/save-gas.html</loc></url>
-<url><loc>https://aolarytech.com/knowledge/central-asia.html</loc></url>
-<url><loc>https://aolarytech.com/technology.html</loc></url>
-<url><loc>https://aolarytech.com/contact.html</loc></url>
-<url><loc>https://aolarytech.com/ru/index.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/a-series.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/a-series/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/a-series/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/a-series/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/a-series/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/a-series/36kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/a-series/40kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c7.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c7/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c7/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c7/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c7/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c7/36kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c7/40kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c9-pro.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c9-pro/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c9-pro/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c9-pro/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/c9-pro/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/m6.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/m6/50kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/m6/55kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/m6/60kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/m6/65kw.html</loc></url>
-<url><loc>https://aolarytech.com/ru/factory.html</loc></url>
-<url><loc>https://aolarytech.com/ru/dealers.html</loc></url>
-<url><loc>https://aolarytech.com/ru/dealers/distributors.html</loc></url>
-<url><loc>https://aolarytech.com/ru/dealers/projects.html</loc></url>
-<url><loc>https://aolarytech.com/ru/dealers/spare-parts.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support/installation.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support/usage.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support/troubleshooting.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support/maintenance.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support/troubleshooting/low-pressure.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support/troubleshooting/no-ignition.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support/troubleshooting/no-hot-water.html</loc></url>
-<url><loc>https://aolarytech.com/ru/support/troubleshooting/noise.html</loc></url>
-<url><loc>https://aolarytech.com/ru/knowledge.html</loc></url>
-<url><loc>https://aolarytech.com/ru/knowledge/choosing.html</loc></url>
-<url><loc>https://aolarytech.com/ru/knowledge/condensing-vs-classic.html</loc></url>
-<url><loc>https://aolarytech.com/ru/knowledge/save-gas.html</loc></url>
-<url><loc>https://aolarytech.com/ru/knowledge/central-asia.html</loc></url>
-<url><loc>https://aolarytech.com/ru/technology.html</loc></url>
-<url><loc>https://aolarytech.com/ru/contact.html</loc></url>
-<url><loc>https://aolarytech.com/zh/index.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/a-series.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/a-series/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/a-series/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/a-series/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/a-series/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/a-series/36kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/a-series/40kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c7.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c7/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c7/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c7/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c7/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c7/36kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c7/40kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c9-pro.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c9-pro/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c9-pro/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c9-pro/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/c9-pro/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/m6.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/m6/50kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/m6/55kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/m6/60kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/m6/65kw.html</loc></url>
-<url><loc>https://aolarytech.com/zh/factory.html</loc></url>
-<url><loc>https://aolarytech.com/zh/dealers.html</loc></url>
-<url><loc>https://aolarytech.com/zh/dealers/distributors.html</loc></url>
-<url><loc>https://aolarytech.com/zh/dealers/projects.html</loc></url>
-<url><loc>https://aolarytech.com/zh/dealers/spare-parts.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support/installation.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support/usage.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support/troubleshooting.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support/maintenance.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support/troubleshooting/low-pressure.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support/troubleshooting/no-ignition.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support/troubleshooting/no-hot-water.html</loc></url>
-<url><loc>https://aolarytech.com/zh/support/troubleshooting/noise.html</loc></url>
-<url><loc>https://aolarytech.com/zh/knowledge.html</loc></url>
-<url><loc>https://aolarytech.com/zh/knowledge/choosing.html</loc></url>
-<url><loc>https://aolarytech.com/zh/knowledge/condensing-vs-classic.html</loc></url>
-<url><loc>https://aolarytech.com/zh/knowledge/save-gas.html</loc></url>
-<url><loc>https://aolarytech.com/zh/knowledge/central-asia.html</loc></url>
-<url><loc>https://aolarytech.com/zh/technology.html</loc></url>
-<url><loc>https://aolarytech.com/zh/contact.html</loc></url>
-<url><loc>https://aolarytech.com/de/index.html</loc></url>
-<url><loc>https://aolarytech.com/de/products.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/a-series.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/a-series/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/a-series/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/a-series/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/a-series/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/a-series/36kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/a-series/40kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c7.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c7/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c7/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c7/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c7/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c7/36kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c7/40kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c9-pro.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c9-pro/20kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c9-pro/24kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c9-pro/28kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/c9-pro/32kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/m6.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/m6/50kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/m6/55kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/m6/60kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/products/m6/65kw.html</loc></url>
-<url><loc>https://aolarytech.com/de/factory.html</loc></url>
-<url><loc>https://aolarytech.com/de/dealers.html</loc></url>
-<url><loc>https://aolarytech.com/de/dealers/distributors.html</loc></url>
-<url><loc>https://aolarytech.com/de/dealers/projects.html</loc></url>
-<url><loc>https://aolarytech.com/de/dealers/spare-parts.html</loc></url>
-<url><loc>https://aolarytech.com/de/support.html</loc></url>
-<url><loc>https://aolarytech.com/de/support/installation.html</loc></url>
-<url><loc>https://aolarytech.com/de/support/usage.html</loc></url>
-<url><loc>https://aolarytech.com/de/support/troubleshooting.html</loc></url>
-<url><loc>https://aolarytech.com/de/support/maintenance.html</loc></url>
-<url><loc>https://aolarytech.com/de/support/troubleshooting/low-pressure.html</loc></url>
-<url><loc>https://aolarytech.com/de/support/troubleshooting/no-ignition.html</loc></url>
-<url><loc>https://aolarytech.com/de/support/troubleshooting/no-hot-water.html</loc></url>
-<url><loc>https://aolarytech.com/de/support/troubleshooting/noise.html</loc></url>
-<url><loc>https://aolarytech.com/de/knowledge.html</loc></url>
-<url><loc>https://aolarytech.com/de/knowledge/choosing.html</loc></url>
-<url><loc>https://aolarytech.com/de/knowledge/condensing-vs-classic.html</loc></url>
-<url><loc>https://aolarytech.com/de/knowledge/save-gas.html</loc></url>
-<url><loc>https://aolarytech.com/de/knowledge/central-asia.html</loc></url>
-<url><loc>https://aolarytech.com/de/technology.html</loc></url>
-<url><loc>https://aolarytech.com/de/contact.html</loc></url>
-<url><loc>https://aolarytech.com/tr/</loc></url>
-<url><loc>https://aolarytech.com/ar/</loc></url>
-<url><loc>https://aolarytech.com/es/</loc></url>
-<url><loc>https://aolarytech.com/fr/</loc></url>
-<url><loc>https://aolarytech.com/tools.html</loc></url><url><loc>https://aolarytech.com/components.html</loc></url><url><loc>https://aolarytech.com/components/burner.html</loc></url><url><loc>https://aolarytech.com/components/gas-valve.html</loc></url><url><loc>https://aolarytech.com/components/fan.html</loc></url><url><loc>https://aolarytech.com/components/heat-exchanger.html</loc></url><url><loc>https://aolarytech.com/components/pump.html</loc></url><url><loc>https://aolarytech.com/components/control.html</loc></url><url><loc>https://aolarytech.com/markets/russia.html</loc></url><url><loc>https://aolarytech.com/markets/kazakhstan.html</loc></url><url><loc>https://aolarytech.com/markets/uzbekistan.html</loc></url><url><loc>https://aolarytech.com/markets/kyrgyzstan.html</loc></url><url><loc>https://aolarytech.com/ru/tools.html</loc></url><url><loc>https://aolarytech.com/ru/components.html</loc></url><url><loc>https://aolarytech.com/ru/components/burner.html</loc></url><url><loc>https://aolarytech.com/ru/components/gas-valve.html</loc></url><url><loc>https://aolarytech.com/ru/components/fan.html</loc></url><url><loc>https://aolarytech.com/ru/components/heat-exchanger.html</loc></url><url><loc>https://aolarytech.com/ru/components/pump.html</loc></url><url><loc>https://aolarytech.com/ru/components/control.html</loc></url><url><loc>https://aolarytech.com/ru/markets/russia.html</loc></url><url><loc>https://aolarytech.com/ru/markets/kazakhstan.html</loc></url><url><loc>https://aolarytech.com/ru/markets/uzbekistan.html</loc></url><url><loc>https://aolarytech.com/ru/markets/kyrgyzstan.html</loc></url><url><loc>https://aolarytech.com/zh/tools.html</loc></url><url><loc>https://aolarytech.com/zh/components.html</loc></url><url><loc>https://aolarytech.com/zh/components/burner.html</loc></url><url><loc>https://aolarytech.com/zh/components/gas-valve.html</loc></url><url><loc>https://aolarytech.com/zh/components/fan.html</loc></url><url><loc>https://aolarytech.com/zh/components/heat-exchanger.html</loc></url><url><loc>https://aolarytech.com/zh/components/pump.html</loc></url><url><loc>https://aolarytech.com/zh/components/control.html</loc></url><url><loc>https://aolarytech.com/zh/markets/russia.html</loc></url><url><loc>https://aolarytech.com/zh/markets/kazakhstan.html</loc></url><url><loc>https://aolarytech.com/zh/markets/uzbekistan.html</loc></url><url><loc>https://aolarytech.com/zh/markets/kyrgyzstan.html</loc></url><url><loc>https://aolarytech.com/components/plate-exchanger.html</loc></url>
-<url><loc>https://aolarytech.com/components/condensing-exchanger.html</loc></url>
-<url><loc>https://aolarytech.com/components/expansion-vessel.html</loc></url>
-<url><loc>https://aolarytech.com/ru/components/plate-exchanger.html</loc></url>
-<url><loc>https://aolarytech.com/ru/components/condensing-exchanger.html</loc></url>
-<url><loc>https://aolarytech.com/ru/components/expansion-vessel.html</loc></url>
-<url><loc>https://aolarytech.com/zh/components/plate-exchanger.html</loc></url>
-<url><loc>https://aolarytech.com/zh/components/condensing-exchanger.html</loc></url>
-<url><loc>https://aolarytech.com/zh/components/expansion-vessel.html</loc></url>
-<url><loc>https://aolarytech.com/products/as19.html</loc></url>
-<url><loc>https://aolarytech.com/products/compare.html</loc></url>
-<url><loc>https://aolarytech.com/products/heat-pumps.html</loc></url>
-<url><loc>https://aolarytech.com/technology/full-premix.html</loc></url>
-<url><loc>https://aolarytech.com/technology/modulation.html</loc></url>
-<url><loc>https://aolarytech.com/technology/condensing.html</loc></url>
-<url><loc>https://aolarytech.com/resources.html</loc></url>
-<url><loc>https://aolarytech.com/privacy.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/as19.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/compare.html</loc></url>
-<url><loc>https://aolarytech.com/ru/products/heat-pumps.html</loc></url>
-<url><loc>https://aolarytech.com/ru/technology/full-premix.html</loc></url>
-<url><loc>https://aolarytech.com/ru/technology/modulation.html</loc></url>
-<url><loc>https://aolarytech.com/ru/technology/condensing.html</loc></url>
-<url><loc>https://aolarytech.com/ru/resources.html</loc></url>
-<url><loc>https://aolarytech.com/ru/privacy.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/as19.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/compare.html</loc></url>
-<url><loc>https://aolarytech.com/zh/products/heat-pumps.html</loc></url>
-<url><loc>https://aolarytech.com/zh/technology/full-premix.html</loc></url>
-<url><loc>https://aolarytech.com/zh/technology/modulation.html</loc></url>
-<url><loc>https://aolarytech.com/zh/technology/condensing.html</loc></url>
-<url><loc>https://aolarytech.com/zh/resources.html</loc></url>
-<url><loc>https://aolarytech.com/zh/privacy.html</loc></url>
-<url><loc>https://aolarytech.com/products/heat-pump-5hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-5hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-5hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-6hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-6hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-6hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-60hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-60hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-60hp.html</loc></url><url><loc>https://aolarytech.com/technology/atmospheric-combustion.html</loc></url><url><loc>https://aolarytech.com/technology/low-nox.html</loc></url><url><loc>https://aolarytech.com/technology/ignition-stability.html</loc></url><url><loc>https://aolarytech.com/technology/combustion-acoustics.html</loc></url><url><loc>https://aolarytech.com/technology/copper-fin-tube.html</loc></url><url><loc>https://aolarytech.com/technology/plate-heat-exchange.html</loc></url><url><loc>https://aolarytech.com/technology/secondary-condensing.html</loc></url><url><loc>https://aolarytech.com/technology/corrosion-scaling.html</loc></url><url><loc>https://aolarytech.com/technology/pump-performance.html</loc></url><url><loc>https://aolarytech.com/technology/hydraulic-balancing.html</loc></url><url><loc>https://aolarytech.com/technology/system-resistance.html</loc></url><url><loc>https://aolarytech.com/technology/flow-matching.html</loc></url><url><loc>https://aolarytech.com/technology/bypass-system.html</loc></url><url><loc>https://aolarytech.com/technology/temperature-control.html</loc></url><url><loc>https://aolarytech.com/technology/load-response.html</loc></url><url><loc>https://aolarytech.com/technology/weather-compensation.html</loc></url><url><loc>https://aolarytech.com/technology/fault-diagnostics.html</loc></url><url><loc>https://aolarytech.com/technology/remote-control.html</loc></url><url><loc>https://aolarytech.com/technology/combustion-safety.html</loc></url><url><loc>https://aolarytech.com/technology/overheat-protection.html</loc></url><url><loc>https://aolarytech.com/technology/flue-monitoring.html</loc></url><url><loc>https://aolarytech.com/technology/frost-protection.html</loc></url><url><loc>https://aolarytech.com/technology/refrigeration-cycle.html</loc></url><url><loc>https://aolarytech.com/technology/low-ambient-heating.html</loc></url><url><loc>https://aolarytech.com/technology/inverter-control.html</loc></url><url><loc>https://aolarytech.com/technology/cop-scop.html</loc></url><url><loc>https://aolarytech.com/technology/defrost.html</loc></url><url><loc>https://aolarytech.com/ru/technology/atmospheric-combustion.html</loc></url><url><loc>https://aolarytech.com/ru/technology/low-nox.html</loc></url><url><loc>https://aolarytech.com/ru/technology/ignition-stability.html</loc></url><url><loc>https://aolarytech.com/ru/technology/combustion-acoustics.html</loc></url><url><loc>https://aolarytech.com/ru/technology/copper-fin-tube.html</loc></url><url><loc>https://aolarytech.com/ru/technology/plate-heat-exchange.html</loc></url><url><loc>https://aolarytech.com/ru/technology/secondary-condensing.html</loc></url><url><loc>https://aolarytech.com/ru/technology/corrosion-scaling.html</loc></url><url><loc>https://aolarytech.com/ru/technology/pump-performance.html</loc></url><url><loc>https://aolarytech.com/ru/technology/hydraulic-balancing.html</loc></url><url><loc>https://aolarytech.com/ru/technology/system-resistance.html</loc></url><url><loc>https://aolarytech.com/ru/technology/flow-matching.html</loc></url><url><loc>https://aolarytech.com/ru/technology/bypass-system.html</loc></url><url><loc>https://aolarytech.com/ru/technology/temperature-control.html</loc></url><url><loc>https://aolarytech.com/ru/technology/load-response.html</loc></url><url><loc>https://aolarytech.com/ru/technology/weather-compensation.html</loc></url><url><loc>https://aolarytech.com/ru/technology/fault-diagnostics.html</loc></url><url><loc>https://aolarytech.com/ru/technology/remote-control.html</loc></url><url><loc>https://aolarytech.com/ru/technology/combustion-safety.html</loc></url><url><loc>https://aolarytech.com/ru/technology/overheat-protection.html</loc></url><url><loc>https://aolarytech.com/ru/technology/flue-monitoring.html</loc></url><url><loc>https://aolarytech.com/ru/technology/frost-protection.html</loc></url><url><loc>https://aolarytech.com/ru/technology/refrigeration-cycle.html</loc></url><url><loc>https://aolarytech.com/ru/technology/low-ambient-heating.html</loc></url><url><loc>https://aolarytech.com/ru/technology/inverter-control.html</loc></url><url><loc>https://aolarytech.com/ru/technology/cop-scop.html</loc></url><url><loc>https://aolarytech.com/ru/technology/defrost.html</loc></url><url><loc>https://aolarytech.com/zh/technology/atmospheric-combustion.html</loc></url><url><loc>https://aolarytech.com/zh/technology/low-nox.html</loc></url><url><loc>https://aolarytech.com/zh/technology/ignition-stability.html</loc></url><url><loc>https://aolarytech.com/zh/technology/combustion-acoustics.html</loc></url><url><loc>https://aolarytech.com/zh/technology/copper-fin-tube.html</loc></url><url><loc>https://aolarytech.com/zh/technology/plate-heat-exchange.html</loc></url><url><loc>https://aolarytech.com/zh/technology/secondary-condensing.html</loc></url><url><loc>https://aolarytech.com/zh/technology/corrosion-scaling.html</loc></url><url><loc>https://aolarytech.com/zh/technology/pump-performance.html</loc></url><url><loc>https://aolarytech.com/zh/technology/hydraulic-balancing.html</loc></url><url><loc>https://aolarytech.com/zh/technology/system-resistance.html</loc></url><url><loc>https://aolarytech.com/zh/technology/flow-matching.html</loc></url><url><loc>https://aolarytech.com/zh/technology/bypass-system.html</loc></url><url><loc>https://aolarytech.com/zh/technology/temperature-control.html</loc></url><url><loc>https://aolarytech.com/zh/technology/load-response.html</loc></url><url><loc>https://aolarytech.com/zh/technology/weather-compensation.html</loc></url><url><loc>https://aolarytech.com/zh/technology/fault-diagnostics.html</loc></url><url><loc>https://aolarytech.com/zh/technology/remote-control.html</loc></url><url><loc>https://aolarytech.com/zh/technology/combustion-safety.html</loc></url><url><loc>https://aolarytech.com/zh/technology/overheat-protection.html</loc></url><url><loc>https://aolarytech.com/zh/technology/flue-monitoring.html</loc></url><url><loc>https://aolarytech.com/zh/technology/frost-protection.html</loc></url><url><loc>https://aolarytech.com/zh/technology/refrigeration-cycle.html</loc></url><url><loc>https://aolarytech.com/zh/technology/low-ambient-heating.html</loc></url><url><loc>https://aolarytech.com/zh/technology/inverter-control.html</loc></url><url><loc>https://aolarytech.com/zh/technology/cop-scop.html</loc></url><url><loc>https://aolarytech.com/zh/technology/defrost.html</loc></url><url><loc>https://aolarytech.com/solutions/home-heating.html</loc></url><url><loc>https://aolarytech.com/solutions/underfloor.html</loc></url><url><loc>https://aolarytech.com/solutions/radiators.html</loc></url><url><loc>https://aolarytech.com/solutions/hot-water.html</loc></url><url><loc>https://aolarytech.com/solutions/commercial.html</loc></url><url><loc>https://aolarytech.com/solutions/cold-climate.html</loc></url><url><loc>https://aolarytech.com/ru/solutions/home-heating.html</loc></url><url><loc>https://aolarytech.com/ru/solutions/underfloor.html</loc></url><url><loc>https://aolarytech.com/ru/solutions/radiators.html</loc></url><url><loc>https://aolarytech.com/ru/solutions/hot-water.html</loc></url><url><loc>https://aolarytech.com/ru/solutions/commercial.html</loc></url><url><loc>https://aolarytech.com/ru/solutions/cold-climate.html</loc></url><url><loc>https://aolarytech.com/zh/solutions/home-heating.html</loc></url><url><loc>https://aolarytech.com/zh/solutions/underfloor.html</loc></url><url><loc>https://aolarytech.com/zh/solutions/radiators.html</loc></url><url><loc>https://aolarytech.com/zh/solutions/hot-water.html</loc></url><url><loc>https://aolarytech.com/zh/solutions/commercial.html</loc></url><url><loc>https://aolarytech.com/zh/solutions/cold-climate.html</loc></url><url><loc>https://aolarytech.com/tr/index.html</loc></url><url><loc>https://aolarytech.com/tr/products.html</loc></url><url><loc>https://aolarytech.com/tr/technology.html</loc></url><url><loc>https://aolarytech.com/tr/dealers.html</loc></url><url><loc>https://aolarytech.com/tr/contact.html</loc></url><url><loc>https://aolarytech.com/ar/index.html</loc></url><url><loc>https://aolarytech.com/ar/products.html</loc></url><url><loc>https://aolarytech.com/ar/technology.html</loc></url><url><loc>https://aolarytech.com/ar/dealers.html</loc></url><url><loc>https://aolarytech.com/ar/contact.html</loc></url><url><loc>https://aolarytech.com/es/index.html</loc></url><url><loc>https://aolarytech.com/es/products.html</loc></url><url><loc>https://aolarytech.com/es/technology.html</loc></url><url><loc>https://aolarytech.com/es/dealers.html</loc></url><url><loc>https://aolarytech.com/es/contact.html</loc></url><url><loc>https://aolarytech.com/fr/index.html</loc></url><url><loc>https://aolarytech.com/fr/products.html</loc></url><url><loc>https://aolarytech.com/fr/technology.html</loc></url><url><loc>https://aolarytech.com/fr/dealers.html</loc></url><url><loc>https://aolarytech.com/fr/contact.html</loc></url><url><loc>https://aolarytech.com/it/index.html</loc></url><url><loc>https://aolarytech.com/it/products.html</loc></url><url><loc>https://aolarytech.com/it/technology.html</loc></url><url><loc>https://aolarytech.com/it/dealers.html</loc></url><url><loc>https://aolarytech.com/it/contact.html</loc></url><url><loc>https://aolarytech.com/pl/index.html</loc></url><url><loc>https://aolarytech.com/pl/products.html</loc></url><url><loc>https://aolarytech.com/pl/technology.html</loc></url><url><loc>https://aolarytech.com/pl/dealers.html</loc></url><url><loc>https://aolarytech.com/pl/contact.html</loc></url><url><loc>https://aolarytech.com/uk/index.html</loc></url><url><loc>https://aolarytech.com/uk/products.html</loc></url><url><loc>https://aolarytech.com/uk/technology.html</loc></url><url><loc>https://aolarytech.com/uk/dealers.html</loc></url><url><loc>https://aolarytech.com/uk/contact.html</loc></url><url><loc>https://aolarytech.com/kk/index.html</loc></url><url><loc>https://aolarytech.com/kk/products.html</loc></url><url><loc>https://aolarytech.com/kk/technology.html</loc></url><url><loc>https://aolarytech.com/kk/dealers.html</loc></url><url><loc>https://aolarytech.com/kk/contact.html</loc></url><url><loc>https://aolarytech.com/uz/index.html</loc></url><url><loc>https://aolarytech.com/uz/products.html</loc></url><url><loc>https://aolarytech.com/uz/technology.html</loc></url><url><loc>https://aolarytech.com/uz/dealers.html</loc></url><url><loc>https://aolarytech.com/uz/contact.html</loc></url><url><loc>https://aolarytech.com/ky/index.html</loc></url><url><loc>https://aolarytech.com/ky/products.html</loc></url><url><loc>https://aolarytech.com/ky/technology.html</loc></url><url><loc>https://aolarytech.com/ky/dealers.html</loc></url><url><loc>https://aolarytech.com/ky/contact.html</loc></url><url><loc>https://aolarytech.com/heat-load.html</loc></url><url><loc>https://aolarytech.com/parts-finder.html</loc></url><url><loc>https://aolarytech.com/inquiry.html</loc></url><url><loc>https://aolarytech.com/zh/heat-load.html</loc></url><url><loc>https://aolarytech.com/zh/parts-finder.html</loc></url><url><loc>https://aolarytech.com/zh/inquiry.html</loc></url><url><loc>https://aolarytech.com/ru/heat-load.html</loc></url><url><loc>https://aolarytech.com/ru/parts-finder.html</loc></url><url><loc>https://aolarytech.com/ru/inquiry.html</loc></url><url><loc>https://aolarytech.com/products/boilers.html</loc></url><url><loc>https://aolarytech.com/zh/products/boilers.html</loc></url><url><loc>https://aolarytech.com/ru/products/boilers.html</loc></url><url><loc>https://aolarytech.com/de/products/boilers.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-8hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-10hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-12hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-15hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-25hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-30hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-40hp.html</loc></url><url><loc>https://aolarytech.com/products/heat-pump-50hp.html</loc></url><url><loc>https://aolarytech.com/products/eqd.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-8hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-10hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-12hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-15hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-25hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-30hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-40hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/heat-pump-50hp.html</loc></url><url><loc>https://aolarytech.com/zh/products/eqd.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-8hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-10hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-12hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-15hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-25hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-30hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-40hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/heat-pump-50hp.html</loc></url><url><loc>https://aolarytech.com/ru/products/eqd.html</loc></url></urlset>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/index.html</loc>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/products.html</loc>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/oem-odm.html</loc>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/about.html</loc>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/blog/index.html</loc>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/blog/modulyatsiya-1-10-chto-eto-daet-na-praktike.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/blog/what-1-10-modulation-means-for-gas-use-and-comfort.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/blog/kondensatsionnyy-ili-obychnyy-kotel-v-chem-raznitsa.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/blog/condensing-vs-non-condensing-boilers.html</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/blog/kak-vybrat-nastennyy-gazovyy-kotel.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://savannahchang99-web.github.io/aolary-site/blog/how-to-choose-a-gas-wall-hung-boiler.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+</urlset>
