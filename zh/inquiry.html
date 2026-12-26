@@ -1,24 +1,29 @@
 <!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>发送询盘 | Aolary</title><meta name="description" content="燃气壁挂炉，2013年起在中国佛山设计制造。采暖与生活热水，±0.5°C精准恒温。">
+<title>Aolary | Request a quote</title><meta name="description" content="燃气壁挂炉，2013年起在中国佛山设计制造。采暖与生活热水，±0.5°C精准恒温。">
 <link rel="stylesheet" href="../assets/css/styles.css?v=105"></head><body>
-<header class="site"><div class="wrap"><a class="logo" href="../zh/index.html"><img src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"></a><button class="menu-btn" type="button" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button><nav class="main"><span class="hasdrop"><a href="../zh/products.html">产品中心</a><span class="drop"></span></span><a href="../zh/technology.html">技术中心</a><a href="../zh/solutions.html">解决方案</a><a href="../zh/dealers.html">商业合作</a><a href="../zh/factory.html">关于我们</a><a href="../zh/contact.html">联系我们</a></nav><div class="sp"></div><select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../inquiry.html">English</option><option value="../zh/inquiry.html" selected>中文</option><option value="../ru/inquiry.html">Русский</option><option value="../de/index.html">Deutsch</option><option value="../tr/index.html">Türkçe</option><option value="../ar/index.html">العربية</option><option value="../es/index.html">Español</option><option value="../fr/index.html">Français</option><option value="../it/index.html">Italiano</option><option value="../pl/index.html">Polski</option><option value="../uk/index.html">Українська</option><option value="../kk/index.html">Қазақша</option><option value="../uz/index.html">O‘zbekcha</option><option value="../ky/index.html">Кыргызча</option></select><a class="btn small" href="../zh/inquiry.html">获取报价</a></div></header><main><section class="sec top"><div class="wrap"><h1 class="h1">发送询盘</h1><p class="sub">填写型号、数量、目的地和期望交期。通过邮件或WhatsApp继续——无需注册。</p>
-<div class="calc" style="max-width:860px;margin:24px auto">
-<label>姓名</label><input id="q-name"><label>公司</label><input id="q-company">
-<label>国家/城市</label><input id="q-country"><label>邮箱</label><input id="q-email" type="email">
-<label>WhatsApp</label><input id="q-wa"><label>意向型号</label><input id="q-model">
-<label>数量（台）</label><input id="q-qty" type="number" min="1"><label>期望交期</label><input id="q-date" type="date"><label>留言</label><textarea id="q-msg" rows="4" style="width:100%"></textarea>
-
-<p><button class="btn" onclick="sendQ('mail')">邮件发送</button> <button class="btn" onclick="sendQ('wa')">WhatsApp发送</button> <button class="btn" type="button" onclick="clearQ()">清空填写</button></p>
-<p class="note">savannah.chang@aolarytech.com · WhatsApp +86 18923280374</p><p class="note">您填写的内容只进入您发送的邮件或WhatsApp消息，本页不保存任何内容。见<a href="privacy.html">隐私说明</a>。</p></div></div></section>
-<script>var P=new URLSearchParams(location.search);if(P.get('model'))document.getElementById('q-model').value=P.get('model');if(P.get('note'))document.getElementById('q-msg').value=P.get('note');
-function val(id){return document.getElementById(id).value.trim()}
-function clearQ(){document.querySelectorAll('.calc input,.calc textarea').forEach(e=>e.value='')}
-function sendQ(ch){var d={name:val('q-name'),company:val('q-company'),country:val('q-country'),email:val('q-email'),wa:val('q-wa'),model:val('q-model'),quantity:val('q-qty'),preferred_delivery_date:val('q-date'),message:val('q-msg'),source:location.href};
-var body=Object.entries(d).filter(e=>e[1]).map(e=>e[0]+': '+e[1]).join('
-');
-if(ch=='mail')location.href='mailto:savannah.chang@aolarytech.com?subject='+encodeURIComponent('Aolary inquiry '+(d.model||''))+'&body='+encodeURIComponent(body);
-else open('https://wa.me/8618923280374?text='+encodeURIComponent(body));}</script></main></main><footer><div class="wrap"><div class="fgrid">
+<header class="site"><div class="wrap"><a class="logo" href="../zh/index.html"><img src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"></a><button class="menu-btn" type="button" aria-label="Menu" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button><nav class="main"><span class="hasdrop"><a href="../zh/products.html">产品中心</a><span class="drop"></span></span><a href="../zh/technology.html">技术中心</a><a href="../zh/solutions.html">解决方案</a><a href="../zh/dealers.html">商业合作</a><a href="../zh/factory.html">关于我们</a><a href="../zh/contact.html">联系我们</a></nav><div class="sp"></div><select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../inquiry.html">English</option><option value="../zh/inquiry.html" selected>中文</option><option value="../ru/inquiry.html">Русский</option><option value="../de/index.html">Deutsch</option><option value="../tr/index.html">Türkçe</option><option value="../ar/index.html">العربية</option><option value="../es/index.html">Español</option><option value="../fr/index.html">Français</option><option value="../it/index.html">Italiano</option><option value="../pl/index.html">Polski</option><option value="../uk/index.html">Українська</option><option value="../kk/index.html">Қазақша</option><option value="../uz/index.html">O‘zbekcha</option><option value="../ky/index.html">Кыргызча</option></select><a class="btn small" href="../zh/inquiry.html">获取报价</a></div></header><main><style>
+.inq-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:22px;max-width:1100px;margin:auto;padding:20px}
+.inq-grid aside,.inq-grid form{border-radius:18px;background:#fff;padding:24px;min-width:0;box-shadow:0 2px 14px rgba(16,47,76,.08)}
+.inq-grid aside{background:#0b3051;color:#fff;align-self:start}
+.inq-grid img{width:100%;display:block;border-radius:10px}
+.inq-grid label{display:block;font-weight:600;margin:10px 0;min-width:0}
+.inq-grid input,.inq-grid textarea,.inq-grid select{width:100%;font:inherit;padding:11px;border:1px solid #9fbbcf;border-radius:8px;margin-top:5px;font-weight:400;box-sizing:border-box}
+.inq-grid .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.inq-grid pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;padding:14px;background:#eef6fc}
+.inq-grid .row{display:flex;gap:12px;flex-wrap:wrap}.inq-grid .row button{cursor:pointer;font-weight:600;padding:11px 18px;border-radius:8px;border:1px solid #064e87;background:#fff;color:#064e87}
+.inq-grid .row button:first-child{background:#005da3;color:#fff}
+@media(max-width:760px){.inq-grid,.inq-grid .grid{grid-template-columns:1fr}.inq-grid{padding:12px}.inq-grid .row button{width:100%}}
+</style><div class="inq-grid"><aside><small id="series"></small><h1 id="title"></h1><p id="intro"></p><figure style="margin:20px 0"><img id="pic" alt=""><figcaption id="caption" style="margin-top:8px;font-size:14px"></figcaption></figure><details open><summary id="tech"></summary><ul id="spec"></ul></details><small id="basis"></small></aside>
+<form id="request"><label style="font-weight:600">Language / Язык / 语言<select id="locale" aria-label="Language"><option value="en">English</option><option value="ru">Русский</option><option value="zh">中文</option></select></label><h2 id="heading"></h2><label><span></span><select id="model"></select></label>
+<div class="grid"><label><span></span><input id="qty" type="number" min="1" max="999999" step="1" required></label><label><span></span><input id="country" maxlength="65" required pattern=".*\S.*"></label>
+<label><span></span><input id="buyer" autocomplete="name" maxlength="65" required pattern=".*\S.*"></label><label><span></span><input id="org" autocomplete="organization" maxlength="90"></label>
+<label><span></span><input id="mail" type="email" maxlength="120" autocomplete="email"></label><label><span></span><input id="tel" type="tel" maxlength="25" autocomplete="tel"></label>
+<label><span></span><input id="date" type="date"></label><label><span></span><select id="purpose"></select></label></div>
+<label><span></span><textarea id="note" rows="3" maxlength="350"></textarea></label>
+<small id="help"></small><details id="preview"><summary id="see"></summary><pre id="draft"></pre></details>
+<div class="row"><button type="submit" value="email">Email</button><button type="submit" value="wa">WhatsApp</button><button id="copy" type="button"></button><button type="reset" id="clear"></button></div><p id="notice" role="status"></p><small id="privacy"></small><p><a href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a><br>WhatsApp +86 18923280374</p></form></div>
+<script>if(!new URLSearchParams(location.search).get("lang"))history.replaceState(null,"",location.pathname+"?lang=zh"+(location.search?"&"+location.search.slice(1):""));</script><script src="../assets/js/inquiry-final.js"></script></main></main><footer><div class="wrap"><div class="fgrid">
 <div><img class="flogo" src="../assets/img/aolary-wordmark-blue.png" alt="Aolary"><p>燃气壁挂炉 · 中国佛山</p></div>
 <div><h4>产品</h4><a href="../zh/products/a-series.html">A Series</a><a href="../zh/products/c7.html">C7</a><a href="../zh/products/c9-pro.html">C9 Pro</a><a href="../zh/products/m6.html">M6</a></div>
 <div><h4>联系</h4><a href="mailto:savannah.chang@aolarytech.com">savannah.chang@aolarytech.com</a><a href="https://wa.me/8618923280374">WhatsApp +86 18923280374</a></div>
